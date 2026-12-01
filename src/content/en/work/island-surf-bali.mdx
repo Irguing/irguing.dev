@@ -1,16 +1,33 @@
+import { CaseSection } from '../../../components/mdx/CaseSection'
+import { Pieces, Piece } from '../../../components/mdx/Pieces'
+
+<CaseSection lang="en" note="case.island-surf-bali.problem">
+
 ## The problem
 
 The school's website was made with a generic site builder. It needed to turn visits into bookings and to show what activity marketplaces check: prices, cancellation policy, operator details and verifiable contact information.
 
+</CaseSection>
+
+<CaseSection lang="en">
+
 ## What I built
 
-- A **Next.js 16** site with React 19, TypeScript, Tailwind CSS v4 and MDX, deployed on Vercel from a high-fidelity mockup.
-- **WhatsApp** booking links with a message pre-filled for each section, so there are no forms and no personal data to store.
-- A **daily Google reviews sync** (Google Places API and Upstash Redis) that feeds the reviews section and the JSON-LD.
-- **CSP and HSTS** security headers.
-- **79 unit tests** with Vitest and **36 end-to-end tests** with Playwright, including axe accessibility checks, plus a Lighthouse budget in CI on GitHub Actions.
+<Pieces>
+  <Piece accent title="WhatsApp bookings" stack={['WhatsApp']}>Booking links with a message pre-filled for each section, so there are no forms and no personal data to store.</Piece>
+  <Piece title="A Next.js 16 site" stack={['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'MDX']}>Deployed on Vercel from a high-fidelity mockup.</Piece>
+  <Piece title="Synced Google reviews" stack={['Google Places API', 'Upstash Redis']}>A daily sync that feeds the reviews section and the JSON-LD.</Piece>
+  <Piece title="Security headers" stack={['CSP', 'HSTS']}>CSP and HSTS security headers.</Piece>
+  <Piece title="Tests and CI" stack={['Vitest', 'Playwright', 'axe', 'GitHub Actions']}>79 unit tests and 36 end-to-end tests, including axe accessibility checks, plus a Lighthouse budget in CI on GitHub Actions.</Piece>
+</Pieces>
+
+</CaseSection>
+
+<CaseSection lang="en">
 
 ## Results
 
 - Live at islandsurfbali.com.
 - WhatsApp bookings from every section, with the information GetYourGuide, Viator and TripAdvisor ask for in plain sight.
+
+</CaseSection>
