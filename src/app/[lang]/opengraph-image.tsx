@@ -16,14 +16,14 @@ export default async function OpengraphImage({ params }: { params: Promise<{ lan
   const dict = getDictionary(isLocale(lang) ? lang : 'es')
   return new ImageResponse(
     (
-      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#111110', color: '#f3efe7', padding: 72 }}>
-        <div style={{ display: 'flex', fontSize: 32, fontWeight: 800 }}>irguing<span style={{ color: '#ff6a2b' }}>.</span>dev</div>
+      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#16213A', color: '#EEF2F8', padding: 72 }}>
+        <div style={{ display: 'flex', alignItems: 'center', fontSize: 32, fontWeight: 800 }}>
+          <div style={{ display: 'flex', width: 22, height: 22, borderRadius: 11, background: '#E9A26A', marginRight: 16 }} />
+          Irguing Frautes
+        </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ display: 'flex', flexDirection: 'column', fontSize: 76, fontWeight: 800, lineHeight: 1.02, letterSpacing: -2 }}>
-            <span>{dict.hero.title}</span>
-            <span style={{ color: '#ff6a2b' }}>{dict.hero.titleAccent}</span>
-          </div>
-          <div style={{ display: 'flex', fontSize: 30, color: '#b9b2a6', marginTop: 28 }}>Irguing Frautes · {dict.hero.eyebrow}</div>
+          <div style={{ display: 'flex', maxWidth: 1000, fontSize: 72, fontWeight: 800, lineHeight: 1.02, letterSpacing: -2 }}>{dict.hero.title}</div>
+          <div style={{ display: 'flex', marginTop: 28, fontSize: 30, color: '#B9DDF2' }}>{dict.hero.role}</div>
         </div>
       </div>
     ),

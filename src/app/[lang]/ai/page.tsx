@@ -3,6 +3,7 @@ import { langFrom } from '@/i18n/params'
 import { getDictionary } from '@/i18n/get-dictionary'
 import { pageMetadata } from '@/seo/metadata'
 import { aiBodies } from '@/content/bodies'
+import { Section } from '@/components/Section'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -17,11 +18,13 @@ export default async function AiPage({ params }: Props) {
   const dict = getDictionary(lang)
   const Body = aiBodies[lang]
   return (
-    <article className="mx-auto max-w-3xl px-6 pb-16 pt-6">
-      <h1 className="font-display text-5xl sm:text-6xl">{dict.ai.title}</h1>
-      <div className="prose mt-8 text-lg">
-        <Body />
-      </div>
+    <article className="shell pb-16">
+      <Section labelledBy="ai-title">
+        <h1 id="ai-title" className="page-title">{dict.ai.title}</h1>
+        <div className="prose mt-8 text-lg">
+          <Body />
+        </div>
+      </Section>
     </article>
   )
 }

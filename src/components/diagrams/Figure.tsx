@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 export function Figure({ id, title, desc, viewBox, children }: { id: string; title: string; desc: string; viewBox: string; children: ReactNode }) {
   return (
-    <figure className="my-8 overflow-x-auto rounded-xl border border-line p-4">
+    <figure className="my-8 overflow-x-auto rounded-2xl border-[1.5px] border-line/25 p-4">
       <svg viewBox={viewBox} role="img" aria-labelledby={`${id}-title ${id}-desc`} className="h-auto w-full min-w-[560px]">
         <title id={`${id}-title`}>{title}</title>
         <desc id={`${id}-desc`}>{desc}</desc>
@@ -13,7 +13,7 @@ export function Figure({ id, title, desc, viewBox, children }: { id: string; tit
         </defs>
         {children}
       </svg>
-      <figcaption className="mt-3 text-sm text-muted">{title}</figcaption>
+      <figcaption className="mt-3 text-sm text-ink-2">{title}</figcaption>
     </figure>
   )
 }
