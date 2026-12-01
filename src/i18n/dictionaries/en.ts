@@ -17,30 +17,59 @@ export const en: Dictionary = {
     mainNav: 'Main navigation',
     switchLang: 'Leer en español',
   },
-  nav: { work: 'Work', ai: 'AI', experience: 'Experience', cv: 'Download CV' },
+  nav: { work: 'Work', ai: 'AI', experience: 'Experience', cv: 'CV' },
   theme: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme' },
   hero: {
+    // Legacy (old home page), removed in Task 14.
     eyebrow: 'Lead Full Stack Developer · React / Next.js / Node',
-    title: 'Software a business uses',
     titleAccent: 'every single day.',
     lead: "I'm the sole developer and technical lead at Compro Tus Juegos: I designed and run its web app, its CRM and its eBay and WhatsApp integrations in production. I build with AI agents through a spec, plan, tests and review workflow.",
     ctaWork: 'See the work',
+    // Redesign.
+    role: 'Lead Full Stack Developer in Madrid',
+    title: 'I build the software a business runs on every day.',
+    leadBefore: "I'm the sole developer and technical lead at Compro Tus Juegos: its web app, its CRM and its eBay and WhatsApp integrations, ",
+    leadMark: 'in production',
+    leadAfter: '.',
+    stackLabel: 'Stack',
+    remote: 'Madrid or remote',
     ctaCv: 'Download CV',
+    photoAlt: 'Irguing Frautes smiling at home',
   },
   home: {
     workTitle: 'Work',
     aiTitle: 'How I work with AI',
+    // Legacy (old home page), removed in Task 14.
     aiBody:
       'One agent builds, another reviews each delivery through written handoff files. Every change goes through spec, plan, tests and review, with an agent contract per project and persistent memory between sessions.',
-    aiLink: 'See the method',
+    aiIntro:
+      'I work with AI agents like a small team: I decide what gets built and when it ships; the agents execute, and the one that writes the code is never the one that approves it.',
+    aiSteps: [
+      { name: 'Spec', line: "What, why and what's out of scope" },
+      { name: 'Plan', line: 'Small tasks, each with its test command' },
+      { name: 'Handoff', line: 'A written brief for the agent' },
+      { name: 'Build', line: "Test-first wherever there's logic" },
+      { name: 'Review', line: 'Another agent, against the plan' },
+      { name: 'Verify', line: 'Run it and read the output' },
+    ],
+    aiLink: 'See the full method',
     experienceTitle: 'Recent experience',
-    experienceLink: 'See all experience',
+    experienceLink: 'See all experience, since 2013',
   },
-  work: { role: 'My role', stack: 'Stack', live: 'Visit the live site', back: 'Back to work' },
+  work: {
+    role: 'My role',
+    period: 'Period',
+    stack: 'Stack',
+    live: 'Visit the live site',
+    back: 'Work',
+    next: 'Next case',
+    peek: 'see the case',
+  },
   ai: { title: 'How I work with AI' },
   experience: {
     title: 'Experience',
     intro: '10+ years of web development experience: from WordPress agencies to running a business’s whole platform in production.',
+    more: 'See highlights',
   },
   cv: {
     title: 'CV',
@@ -54,6 +83,8 @@ export const en: Dictionary = {
     email: 'Email',
     linkedin: 'LinkedIn',
     github: 'GitHub',
+    cv: 'Download CV',
+    catAlt: 'Irguing Frautes holding a cream-coloured cat with blue eyes',
   },
   footer: { source: 'Source code of this site' },
 }

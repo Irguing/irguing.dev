@@ -12,3 +12,6 @@ export type ExperienceEntry = {
 }
 
 export const experience: Record<Locale, ExperienceEntry[]> = raw
+
+/** True for the job still in progress ("sep 2026 - actualidad", "Sep 2026 - Present"). */
+export const isCurrent = (dates: string) => /actualidad|present/i.test(dates)

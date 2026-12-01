@@ -9,7 +9,7 @@ export function CaseCard({ study, lang, featured = false }: { study: CaseStudy; 
     <Link
       href={`/${lang}/work/${study.slug}`}
       className={`group block rounded-2xl border p-5 transition-transform hover:-translate-y-0.5 ${featured ? 'md:col-span-2' : ''}`}
-      style={{ background: `var(--card-${study.tone})`, borderColor: `var(--card-${study.tone}-line)` }}
+      style={{ background: study.variant === 'tinted' ? 'var(--ice-bg)' : study.variant === 'featured' ? 'var(--ginger-bg)' : 'transparent' }}
     >
       <p className="text-sm text-muted">{copy.period}</p>
       <h3 className="mt-1 font-display text-2xl">{study.name}</h3>

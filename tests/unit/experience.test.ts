@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { experience } from '@/data/experience'
+import { experience, isCurrent } from '@/data/experience'
 import contact from '@/data/contact.json'
 
 const startYear = (dates: string) => Number(dates.match(/\d{4}/)?.[0])
@@ -28,5 +28,14 @@ describe('contact data', () => {
     expect(contact.email).toMatch(/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/)
     expect(contact.linkedin).toBe('https://www.linkedin.com/in/irguing')
     expect(contact.github).toBe('https://github.com/Irguing')
+  })
+})
+
+describe('current job', () => {
+  it('is exactly one entry per locale, the first one', () => {
+    for (const list of [experience.es, experience.en]) {
+      expect(list.filter((e) => isCurrent(e.dates))).toHaveLength(1)
+      expect(isCurrent(list[0].dates)).toBe(true)
+    }
   })
 })
