@@ -29,10 +29,3 @@
   color-scheme: light;
 }
 
-/* Legacy names still used by pages not yet redesigned. Removed in Task 14. */
-:root {
-  --bg: var(--paper);
-  --fg: var(--ink);
-  --muted: var(--ink-2);
-  --accent: var(--pen);
-}

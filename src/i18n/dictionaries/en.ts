@@ -20,12 +20,6 @@ export const en: Dictionary = {
   nav: { work: 'Work', ai: 'AI', experience: 'Experience', cv: 'CV' },
   theme: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme' },
   hero: {
-    // Legacy (old home page), removed in Task 14.
-    eyebrow: 'Lead Full Stack Developer · React / Next.js / Node',
-    titleAccent: 'every single day.',
-    lead: "I'm the sole developer and technical lead at Compro Tus Juegos: I designed and run its web app, its CRM and its eBay and WhatsApp integrations in production. I build with AI agents through a spec, plan, tests and review workflow.",
-    ctaWork: 'See the work',
-    // Redesign.
     role: 'Lead Full Stack Developer in Madrid',
     title: 'I build the software a business runs on every day.',
     leadBefore: "I'm the sole developer and technical lead at Compro Tus Juegos: its web app, its CRM and its eBay and WhatsApp integrations, ",
@@ -39,9 +33,6 @@ export const en: Dictionary = {
   home: {
     workTitle: 'Work',
     aiTitle: 'How I work with AI',
-    // Legacy (old home page), removed in Task 14.
-    aiBody:
-      'One agent builds, another reviews each delivery through written handoff files. Every change goes through spec, plan, tests and review, with an agent contract per project and persistent memory between sessions.',
     aiIntro:
       'I work with AI agents like a small team: I decide what gets built and when it ships; the agents execute, and the one that writes the code is never the one that approves it.',
     aiSteps: [

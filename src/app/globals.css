@@ -18,11 +18,6 @@
   --color-line: var(--line);
   --font-sans: var(--font-hanken), system-ui, sans-serif;
   --font-hand: var(--font-kalam), cursive;
-  /* Legacy names, removed in Task 14. */
-  --color-bg: var(--paper);
-  --color-fg: var(--ink);
-  --color-muted: var(--ink-2);
-  --color-accent: var(--pen);
 }
 
 body {
@@ -31,9 +26,6 @@ body {
   font-family: var(--font-hanken), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
-
-/* Legacy, removed in Task 14. */
-.font-display { font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; }
 
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: 1rem; top: 1rem; z-index: 50; background: var(--ink); color: var(--paper); padding: 0.5rem 1rem; border-radius: 999px; }

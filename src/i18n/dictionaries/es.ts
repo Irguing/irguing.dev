@@ -18,12 +18,6 @@ export const es = {
   nav: { work: 'Casos', ai: 'IA', experience: 'Experiencia', cv: 'CV' },
   theme: { toDark: 'Cambiar a tema oscuro', toLight: 'Cambiar a tema claro' },
   hero: {
-    // Legacy (old home page), removed in Task 14.
-    eyebrow: 'Lead Full Stack Developer · React / Next.js / Node',
-    titleAccent: 'todos los días.',
-    lead: 'Soy el único desarrollador y responsable técnico de Compro Tus Juegos: diseñé y mantengo en producción su web app, su CRM y sus integraciones con eBay y WhatsApp. Trabajo con agentes de IA siguiendo un flujo de especificación, plan, tests y revisión.',
-    ctaWork: 'Ver casos',
-    // Redesign.
     role: 'Lead Full Stack Developer en Madrid',
     title: 'Construyo el software con el que un negocio trabaja cada día.',
     leadBefore: 'Soy el único desarrollador y responsable técnico de Compro Tus Juegos: su web app, su CRM y sus integraciones con eBay y WhatsApp, ',
@@ -37,9 +31,6 @@ export const es = {
   home: {
     workTitle: 'Casos',
     aiTitle: 'Cómo trabajo con IA',
-    // Legacy (old home page), removed in Task 14.
-    aiBody:
-      'Un agente construye y otro revisa cada entrega, a través de archivos escritos. Cada cambio pasa por especificación, plan, tests y revisión, con un contrato de agentes por proyecto y memoria persistente entre sesiones.',
     aiIntro:
       'Trabajo con agentes de IA como con un equipo pequeño: yo decido qué se construye y cuándo se publica; los agentes ejecutan, y el que escribe el código nunca es el que lo aprueba.',
     aiSteps: [
