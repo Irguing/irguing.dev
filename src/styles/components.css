@@ -36,15 +36,48 @@
 }
 .case-card:hover .case-card__peek, .case-card:focus-visible .case-card__peek { opacity: 1; transform: translateY(0) rotate(-3deg); }
 
-/* AI workflow track */
-.ai-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 10px; margin: 0; padding: 0; list-style: none; }
-@media (min-width: 860px) { .ai-track { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
-.ai-step { border-top: 3px solid color-mix(in srgb, var(--line) 20%, transparent); padding-top: 12px; transition: border-color .2s ease; }
-.ai-step:hover { border-color: var(--ginger); }
-.ai-step--review { border-color: var(--pen); }
-.ai-step__n { display: block; font-size: 13px; font-weight: 800; color: var(--ink-2); }
-.ai-step strong { display: block; margin: 2px 0 4px; font-size: 17px; }
-.ai-step__line { display: block; font-size: 14px; color: var(--ink-2); }
+/* AI workflow accordion. Below 1100px the steps stack vertically and open downwards;
+   from 1100px they sit in a row and the open one takes five parts of the width. */
+.ai-acc { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; interpolate-size: allow-keywords; }
+.ai-acc__item {
+  position: relative; height: 64px; overflow: hidden; border-radius: 22px; padding: 0 18px 16px;
+  background: var(--ice-bg); color: var(--ink);
+  transition: height .45s cubic-bezier(.2, .8, .2, 1), flex-grow .55s cubic-bezier(.2, .8, .2, 1), background-color .35s ease, color .35s ease;
+}
+.ai-acc__item:nth-child(even) { background: var(--ginger-bg); }
+.ai-acc__item.is-review { background: var(--review-bg); }
+.ai-acc__item.is-open { height: auto; background: var(--ink); color: var(--paper); }
+.ai-acc__panel { all: unset; position: absolute; inset: 0; z-index: 1; cursor: pointer; border-radius: inherit; }
+.ai-acc__panel:focus-visible { outline: 2px solid var(--pen); outline-offset: -4px; }
+.ai-acc__item.is-open .ai-acc__panel:focus-visible { outline-color: var(--ginger-on-ink); }
+.ai-acc__n { position: absolute; top: 14px; left: 18px; font-size: 30px; font-weight: 800; line-height: 1; transition: font-size .35s ease, color .35s ease; }
+.ai-acc__item.is-open .ai-acc__n { font-size: 44px; color: var(--ginger-on-ink); }
+.ai-acc__item.is-review.is-open .ai-acc__n { color: var(--mark); }
+.ai-acc__name { position: absolute; top: 20px; left: 62px; font-size: 18px; font-weight: 800; white-space: nowrap; transition: opacity .25s ease; }
+.ai-acc__item.is-open .ai-acc__name { opacity: 0; }
+/* Closed: hidden after it fades, so screen readers skip it. Open: fades in after the panel grows. */
+.ai-acc__body {
+  position: relative; margin-top: 70px; opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .3s ease, transform .4s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .3s;
+}
+.ai-acc__item.is-open .ai-acc__body {
+  opacity: 1; visibility: visible; transform: none;
+  transition: opacity .3s ease .15s, transform .4s cubic-bezier(.2, .8, .2, 1) .15s, visibility 0s;
+}
+.ai-acc__body strong { display: block; margin-bottom: 6px; font-size: 22px; }
+.ai-acc__body p { margin: 0; max-width: 52ch; font-size: 15px; line-height: 1.5; }
+@media (min-width: 1100px) {
+  .ai-acc { flex-direction: row; gap: 10px; height: 300px; }
+  .ai-acc__item, .ai-acc__item.is-open { flex: 1 1 0; min-width: 0; height: auto; padding: 0; }
+  .ai-acc__item.is-open { flex-grow: 5; }
+  .ai-acc__item:not(.is-open):hover { flex-grow: 1.35; }
+  .ai-acc__n { top: 18px; left: 20px; font-size: 44px; }
+  .ai-acc__item.is-open .ai-acc__n { font-size: 72px; }
+  .ai-acc__name { top: auto; bottom: 18px; left: 22px; writing-mode: vertical-rl; transform: rotate(180deg); font-size: 19px; }
+  .ai-acc__body { position: absolute; left: 26px; right: 26px; bottom: 24px; margin-top: 0; }
+  .ai-acc__body strong { font-size: 28px; }
+  .ai-acc__body p { font-size: 17px; }
+}
 
 /* Experience timeline: real dates, so a timeline is earned */
 .timeline { margin: 0; padding: 0; list-style: none; border-left: 2px solid color-mix(in srgb, var(--line) 25%, transparent); }

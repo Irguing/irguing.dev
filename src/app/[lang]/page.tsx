@@ -9,7 +9,7 @@ import { Hero } from '@/components/Hero'
 import { Section } from '@/components/Section'
 import { noteFor } from '@/components/MarginNote'
 import { CaseCard } from '@/components/CaseCard'
-import { AiTrack } from '@/components/AiTrack'
+import { AiAccordion } from '@/components/AiAccordion'
 import { Timeline } from '@/components/Timeline'
 import { ContactBlock } from '@/components/ContactBlock'
 
@@ -39,7 +39,7 @@ export default async function Home({ params }: Props) {
       <Section labelledBy="ai-title" note={noteFor(lang, 'home.ai')}>
         <h2 id="ai-title" className="section-title">{dict.home.aiTitle}</h2>
         <p className="section-intro">{dict.home.aiIntro}</p>
-        <AiTrack steps={dict.home.aiSteps} />
+        <AiAccordion steps={dict.home.aiSteps} />
         <Link href={`/${lang}/ai`} className="more-link">{dict.home.aiLink}</Link>
       </Section>
 
