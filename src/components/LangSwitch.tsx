@@ -13,11 +13,15 @@ export function LangSwitch({ current, label }: { current: Locale; label: string 
       href={switchLocalePath(pathname, target)}
       hrefLang={target}
       lang={target}
-      aria-label={label}
+      title={label}
       data-testid="lang-switch"
       className="grid h-11 min-w-11 place-items-center rounded-full px-2 font-semibold uppercase hover:text-fg"
     >
-      {target}
+      {/* The accessible name must contain the visible text (WCAG 2.5.3), so no aria-label. */}
+      <span>
+        {target}
+        <span className="sr-only"> · {label}</span>
+      </span>
     </Link>
   )
 }
