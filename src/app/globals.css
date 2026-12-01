@@ -1,26 +1,102 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+[data-theme="dark"] {
+  --bg: #111110;
+  --fg: #f3efe7;
+  --muted: #b9b2a6;
+  --accent: #ff6a2b;
+  --line: #2f2c28;
+  --card-ctj: #2a1a12;
+  --card-ctj-line: #4a2a1a;
+  --card-clinica: #121a2a;
+  --card-clinica-line: #22314f;
+  --card-surf: #0f2219;
+  --card-surf-line: #1d4030;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #555555;
+  --accent: #c2410c;
+  --line: #e4e0d8;
+  --card-ctj: #fff1ea;
+  --card-ctj-line: #f3d3c2;
+  --card-clinica: #eef4ff;
+  --card-clinica-line: #d1def7;
+  --card-surf: #e9fbf3;
+  --card-surf-line: #c5ecd8;
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-line: var(--line);
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 50;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.prose { line-height: 1.7; }
+.prose h2 {
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+  margin: 2.5rem 0 1rem;
+}
+.prose p, .prose ul, .prose ol, .prose figure { margin: 1rem 0; }
+.prose ul { list-style: disc; padding-left: 1.25rem; }
+.prose ol { list-style: decimal; padding-left: 1.25rem; }
+.prose li { margin: 0.4rem 0; }
+.prose strong { font-weight: 700; }
+.prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.prose code { font-size: 0.9em; border: 1px solid var(--line); border-radius: 4px; padding: 0 0.25rem; }
+
+/* Diagrams */
+.dg-box { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; }
+.dg-box-accent { fill: var(--bg); stroke: var(--accent); stroke-width: 2; }
+.dg-line { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+.dg-arrow { fill: var(--muted); }
+.dg-text { fill: var(--fg); font: 600 14px var(--font-inter), system-ui, sans-serif; }
+.dg-sub { fill: var(--muted); font: 400 12px var(--font-inter), system-ui, sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
 }
