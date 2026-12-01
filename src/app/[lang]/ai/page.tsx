@@ -34,7 +34,7 @@ export default async function AiPage({ params }: Props) {
             <li key={tool.name} className="tool"><b>{tool.name}</b><span>{tool.role}</span></li>
           ))}
         </ul>
-        <a className="repo-card" href="https://github.com/Irguing/ai-dev-workflow">
+        <a className="repo-card" href="https://github.com/Irguing/ai-dev-workflow" target="_blank" rel="noopener noreferrer">
           {dict.ai.repoLead}
           <span>ai-dev-workflow <span aria-hidden="true">→</span></span>
         </a>
