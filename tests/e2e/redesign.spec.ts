@@ -53,14 +53,6 @@ test('the home load sequence only animates notes, the highlight and the "now" do
   expect(strays).toEqual([])
 })
 
-test('experience highlights expand on click', async ({ page }) => {
-  await page.goto('/es/experience')
-  const first = page.locator('.timeline-more').first()
-  await expect(first.locator('li').first()).toBeHidden()
-  await first.locator('summary').click()
-  await expect(first.locator('li').first()).toBeVisible()
-})
-
 test('the hero CV button downloads the PDF in the page language', async ({ page }) => {
   for (const lang of ['es', 'en']) {
     await page.goto(`/${lang}`)
@@ -70,7 +62,7 @@ test('the hero CV button downloads the PDF in the page language', async ({ page 
 
 test('every approved home note is rendered', async ({ page }) => {
   await page.goto('/es')
-  const homeIds = Object.keys(notes.es).filter((id) => !id.startsWith('case.'))
+  const homeIds = Object.keys(notes.es).filter((id) => !id.startsWith('case.') && !id.startsWith('ai.'))
   for (const id of homeIds) {
     const text = notes.es[id as keyof typeof notes.es]!
     await expect(page.getByText(text, { exact: true })).toHaveCount(1)
@@ -111,4 +103,14 @@ test('home job cards open on click and mark the current job', async ({ page }) =
   await expect(first.locator('.job__more li').first()).toBeHidden()
   await first.locator('summary').click()
   await expect(first.locator('.job__more li').first()).toBeVisible()
+})
+
+test('every approved AI step note is rendered on /ai', async ({ page }) => {
+  await page.goto('/es/ai')
+  const ids = Object.keys(notes.es).filter((id) => id.startsWith('ai.'))
+  expect(ids).toHaveLength(6)
+  for (const id of ids) {
+    const text = notes.es[id as keyof typeof notes.es]!
+    await expect(page.getByText(text, { exact: true })).toHaveCount(1)
+  }
 })

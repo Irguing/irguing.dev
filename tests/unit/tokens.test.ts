@@ -32,6 +32,10 @@ const pairs: [string, string][] = [
   // AI accordion: the open panel's number, and the closed "Review" panel.
   ['ginger-on-ink', 'ink'],
   ['ink', 'review-bg'], ['ink-2', 'review-bg'],
+  // AI page sheets: documents, terminals and the review diff.
+  ['ink', 'sheet'], ['ink-2', 'sheet'], ['ok', 'sheet'],
+  ['ink', 'diff-del'], ['ink', 'diff-add'],
+  ['term-ink', 'term-bg'], ['term-dim', 'term-bg'], ['term-ok', 'term-bg'], ['term-bad', 'term-bg'],
 ]
 
 describe('color tokens', () => {

@@ -57,11 +57,26 @@ export const en: Dictionary = {
     next: 'Next case',
     peek: 'see the case',
   },
-  ai: { title: 'How I work with AI' },
+  ai: {
+    title: 'How I work with AI',
+    cycleTitle: 'The loop',
+    source:
+      'Each sheet is a word-for-word excerpt from the ai-dev-workflow example. The example is illustrative: the shop and the marketplace are made up, and the repo says so.',
+    toolsTitle: 'The tools',
+    tools: [
+      { name: 'Claude Code', role: 'agent' },
+      { name: 'Codex', role: 'agent' },
+      { name: 'AGENTS.md', role: 'contract per project' },
+      { name: 'MCP', role: 'servers' },
+      { name: 'Engram', role: 'memory between sessions' },
+    ],
+    repoLead: 'The full method, with templates and an example',
+  },
   experience: {
     title: 'Experience',
     intro: '10+ years of web development experience: from WordPress agencies to running a business’s whole platform in production.',
-    more: 'See highlights',
+    stats: { since: 'first web development job', roles: 'roles', remote: 'remote' },
+    chart: { label: 'Timeline: one button per job', now: 'current', dev: 'development', support: 'support' },
   },
   cv: {
     title: 'CV',

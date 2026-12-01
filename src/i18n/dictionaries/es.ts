@@ -55,11 +55,26 @@ export const es = {
     next: 'Siguiente caso',
     peek: 'ver el caso',
   },
-  ai: { title: 'Cómo trabajo con IA' },
+  ai: {
+    title: 'Cómo trabajo con IA',
+    cycleTitle: 'El ciclo',
+    source:
+      'Cada hoja es un extracto literal del ejemplo de ai-dev-workflow, en inglés como el repo. El ejemplo es ilustrativo: la tienda y el marketplace son inventados, y el propio repo lo dice.',
+    toolsTitle: 'Las herramientas',
+    tools: [
+      { name: 'Claude Code', role: 'agente' },
+      { name: 'Codex', role: 'agente' },
+      { name: 'AGENTS.md', role: 'contrato por proyecto' },
+      { name: 'MCP', role: 'servidores' },
+      { name: 'Engram', role: 'memoria entre sesiones' },
+    ],
+    repoLead: 'El método completo, con plantillas y un ejemplo',
+  },
   experience: {
     title: 'Experiencia',
     intro: 'Más de 10 años de experiencia en desarrollo web: de agencias de WordPress a la plataforma completa de un negocio en producción.',
-    more: 'Ver logros',
+    stats: { since: 'primer trabajo en desarrollo web', roles: 'puestos', remote: 'en remoto' },
+    chart: { label: 'Cronología: un botón por trabajo', now: 'actual', dev: 'desarrollo', support: 'soporte' },
   },
   cv: {
     title: 'CV',
