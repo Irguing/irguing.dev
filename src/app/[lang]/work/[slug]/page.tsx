@@ -81,7 +81,8 @@ export default async function WorkPage({ params }: Props) {
                   alt={copy.imageAlt}
                   width={study.image.width}
                   height={study.image.height}
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                   sizes="(min-width: 860px) 860px, 100vw"
                 />
               </div>
