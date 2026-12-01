@@ -28,7 +28,7 @@ export type NoteId = (typeof noteIds)[number]
 export const notes: Record<Locale, Partial<Record<NoteId, string>>> = {
   es: {
     'hero.scan': 'en plantilla desde septiembre de 2026; antes, freelance para CTJ desde 2021',
-    'hero.photo': 'este soy yo, en casa, en Madrid',
+    'hero.photo': 'sí, el del pelo largo soy yo',
     'home.work': 'empieza por CTJ: ahí soy el único desarrollador y todo está en producción',
     'home.ai': 'el paso que más me importa es revisar: quien escribe el código no lo aprueba',
     'home.experience': 'de webs en WordPress en Caracas (2013) a la plataforma completa de un negocio',
@@ -39,7 +39,7 @@ export const notes: Record<Locale, Partial<Record<NoteId, string>>> = {
   },
   en: {
     'hero.scan': 'on staff since September 2026; before that, freelancing for CTJ since 2021',
-    'hero.photo': 'this is me, at home in Madrid',
+    'hero.photo': "yes, I'm the one with the long hair",
     'home.work': "start with CTJ: I'm the only developer there and all of it is in production",
     'home.ai': 'the step I care about most is review: whoever writes the code never approves it',
     'home.experience': 'from WordPress sites in Caracas (2013) to the whole platform of a business',
