@@ -1,0 +1,256 @@
+{
+  "en": [
+    {
+      "company": "Compro Tus Juegos",
+      "role": "Lead Full Stack Developer",
+      "location": "Remote",
+      "dates": "Sep 2026 - Present",
+      "bullets": [
+        "Sole developer and technical owner of the platform: set architecture, technical roadmap and priorities with the business partners; run the infrastructure on Vercel, GitHub and Neon",
+        "Built a self-service quote and sales web app (Next.js, React, TypeScript, Prisma, PostgreSQL on Neon, Vercel): game and console quote tool, catalog, cart and checkout handing off to WhatsApp, cohort-based conversion funnel analytics, Meta Pixel; ~969 automated tests",
+        "Built a custom CRM on Perfex (PHP, MySQL/MariaDB): inventory, purchase and sales orders, payments, PDF receipts and bulk operations, 49 schema versions with migrations, Docker local environment with a sanitized production copy. The whole operation now runs on it (~10 daily users); grading lots for shipment to Miami went from days to hours and the spreadsheets are gone",
+        "Integrated eBay through its official APIs (Inventory, Fulfillment, Taxonomy, messaging) with OAuth 2.0: bulk listing and withdrawal from inventory, per-package shipping, sales and messages back into the CRM; validated in sandbox, live since October 2026",
+        "Replaced ManyChat with an omnichannel inbox inside the CRM: WhatsApp Cloud API (webhooks, Meta-approved templates), eBay messages, voice notes, automatic matching of conversations to leads and customers by phone, remarketing campaigns with opt-out",
+        "Synced the web app (PostgreSQL) and the CRM (MariaDB) with an event hub: idempotent event storage, retry queue on cron, historical backfill and a secure order-status endpoint, so customers see the real status of their order on the web",
+        "Built a quote generator module test-first (PHPUnit): sales pipeline, expiry cron and public quote page, without touching the CRM core"
+      ]
+    },
+    {
+      "company": "Clínica Barragán",
+      "role": "Full Stack Developer (Freelance)",
+      "location": "Madrid, Spain",
+      "dates": "Sep 2026 - Nov 2026",
+      "bullets": [
+        "Replaced an unpatched WordPress 5.4 site (no updates since 2020) with a static Astro 5 site with React 19 islands on Vercel, built pixel-perfect from the designer's mockups and iterated on Vercel previews",
+        "55 treatment pages with MedicalProcedure and FAQ JSON-LD; 588 images in AVIF/WebP and 45 videos in AV1/VP9/H.264",
+        "Contact form on Vercel Functions with the SMTP credential kept server-side; build checks for broken links, sitemap, orphan pages and design parity",
+        "Live at clinicabarragan.es, with more visits from Google search and new enquiries through the form"
+      ]
+    },
+    {
+      "company": "Island Surf Bali",
+      "role": "Full Stack Developer (Freelance)",
+      "location": "Remote",
+      "dates": "Aug 2026 - Sep 2026",
+      "bullets": [
+        "Built the website of a surf school in Bali from a high-fidelity mockup (Next.js 16, React 19, TypeScript, Tailwind CSS v4, MDX on Vercel): WhatsApp booking links plus the operator details, prices and cancellation policy that GetYourGuide, Viator and TripAdvisor reviewers look for; live at islandsurfbali.com",
+        "Daily Google reviews sync (Google Places API, Upstash Redis) feeding the reviews section and the JSON-LD; CSP and HSTS security headers; 79 unit tests (Vitest) and 36 end-to-end tests (Playwright, axe accessibility checks), with a Lighthouse budget in CI on GitHub Actions"
+      ]
+    },
+    {
+      "company": "Generali Seguros",
+      "role": "VIP IT Support Technician",
+      "location": "Madrid, Spain",
+      "dates": "Jul 2023 - Nov 2026",
+      "context": "Contracted through Fractalia (2023-2026) and TCS (2026). In parallel with Compro Tus Juegos (remote) from Sep 2026.",
+      "bullets": [
+        "On-site priority support for 117 VIP users, CEO and department directors included, at the ~1,000-user Madrid headquarters: ~20 tickets a day in ServiceNow (MFA, Microsoft 365, networking, hardware, meeting rooms); sole technician on site for 2 years",
+        "Took part in migrating ~600 devices to Windows 11 with Microsoft Intune and Autopilot; kept the inventory of ~1,500 IT assets and trained the technicians who joined as the team grew from 1 to 4"
+      ]
+    },
+    {
+      "company": "Grupo Decisión Media",
+      "role": "Web Developer (Freelance)",
+      "location": "Madrid, Spain",
+      "dates": "Feb 2023 - Jun 2023",
+      "bullets": [
+        "Built several WordPress sites for the group, ran its social media (planning, publishing, community management) and coordinated 2 people who edited and published content"
+      ]
+    },
+    {
+      "company": "Compro Tus Juegos",
+      "role": "Full Stack Developer (Freelance)",
+      "location": "Remote",
+      "dates": "2021 - Aug 2026",
+      "bullets": [
+        "Built the WooCommerce online store and a WordPress plugin that pulls game pricing data from PriceCharting",
+        "Ran the business's social media: photography, video shooting and editing, Instagram post design and content creation",
+        "In 2026 started the CRM and web app described above as a contractor, before joining full time"
+      ]
+    },
+    {
+      "company": "Ávila VA",
+      "role": "Full Stack Web Developer",
+      "location": "Remote",
+      "dates": "2021 - 2023",
+      "bullets": [
+        "Websites for clients in the US and other markets: SEO for a New York law firm, WooCommerce stores and eLearning platforms on LearnDash",
+        "Worked in Agile teams with Scrum sprints, Kanban boards, daily standups and iterative deliveries to clients"
+      ]
+    },
+    {
+      "company": "Retail Manager",
+      "role": "Technical Support Specialist",
+      "location": "San Juan, Puerto Rico (Remote)",
+      "dates": "2019 - 2021",
+      "bullets": [
+        "Remote POS support in Spanish and English for 100+ clients in Puerto Rico, the Dominican Republic and the US: MikroTik routers and remote VPNs, data fixes directly in the POS SQL database, ticket tracking"
+      ]
+    },
+    {
+      "company": "Valocator",
+      "role": "Full Stack Web Developer",
+      "location": "Florida, USA (Remote)",
+      "dates": "2017 - 2021",
+      "bullets": [
+        "Went from client projects (web, graphic design and WooCommerce stores for schools, small businesses and artists) to lead developer of the company platform",
+        "Helped build a platform of 3 systems on 3 domains on WordPress Multisite with a shared user base and per-system roles, including the training platform; migrated sites, maintained the MySQL database and planned projects directly with the owners",
+        "Worked in Agile teams with Scrum sprints, Kanban boards, daily standups and iterative deliveries"
+      ]
+    },
+    {
+      "company": "Viar",
+      "role": "Web Developer",
+      "location": "Santiago, Chile",
+      "dates": "2016",
+      "bullets": [
+        "WooCommerce stores and landing pages for clients in Chile, delivered in about 3 days per site"
+      ]
+    },
+    {
+      "company": "Punto Creativo",
+      "role": "Web Developer",
+      "location": "Valencia, Spain (Remote)",
+      "dates": "2015 - 2018",
+      "bullets": [
+        "WooCommerce stores, corporate websites and landing pages for local small businesses (taxi companies, a construction firm, hardware stores)"
+      ]
+    },
+    {
+      "company": "High Tech Electrónica",
+      "role": "Web Developer",
+      "location": "Caracas, Venezuela",
+      "dates": "2013 - 2015",
+      "bullets": [
+        "First IT role: websites in WordPress and Joomla for the artists and clients of an event production company, plus office IT support and social media"
+      ]
+    }
+  ],
+  "es": [
+    {
+      "company": "Compro Tus Juegos",
+      "role": "Lead Full Stack Developer",
+      "location": "Remoto",
+      "dates": "sep 2026 - actualidad",
+      "bullets": [
+        "Único desarrollador y responsable técnico de la plataforma: defino la arquitectura, la hoja de ruta técnica y las prioridades con los socios del negocio; administro la infraestructura en Vercel, GitHub y Neon",
+        "Construí una web app de cotización y venta autoservicio (Next.js, React, TypeScript, Prisma, PostgreSQL en Neon, Vercel): cotizador de juegos y consolas, catálogo, carrito y checkout con derivación a WhatsApp, analítica del embudo de conversión por cohortes, Meta Pixel; ~969 tests automatizados",
+        "Construí un CRM a medida sobre Perfex (PHP, MySQL/MariaDB): inventario, órdenes de compra y venta, pagos, recibos PDF y operaciones en lote, 49 versiones de esquema con migraciones, entorno local en Docker con una copia saneada de producción. Toda la operación pasa hoy por él (~10 usuarios diarios); calificar lotes para envío a Miami pasó de días a horas y las hojas de cálculo desaparecieron",
+        "Integré eBay mediante sus APIs oficiales (Inventory, Fulfillment, Taxonomy, mensajería) con OAuth 2.0: publicación y retiro masivo desde el inventario, envío por paquete, ventas y mensajes de vuelta en el CRM; validado en sandbox, en producción desde octubre de 2026",
+        "Reemplacé ManyChat con una bandeja omnicanal dentro del CRM: WhatsApp Cloud API (webhooks, plantillas aprobadas por Meta), mensajes de eBay, notas de voz, vinculación automática de conversaciones con leads y clientes por teléfono, campañas de remarketing con baja voluntaria",
+        "Sincronicé la web app (PostgreSQL) y el CRM (MariaDB) con un hub de eventos: almacenamiento idempotente de eventos, cola de reintentos con cron, carga de datos históricos y un endpoint seguro de estado de orden, para que el cliente vea en la web el estado real de su orden",
+        "Construí con TDD (PHPUnit) un módulo generador de presupuestos: embudo comercial, cron de vencimientos y página pública de presupuesto, sin modificar el núcleo del CRM"
+      ]
+    },
+    {
+      "company": "Clínica Barragán",
+      "role": "Desarrollador Full Stack (Freelance)",
+      "location": "Madrid, España",
+      "dates": "sep 2026 - nov 2026",
+      "bullets": [
+        "Reemplacé un WordPress 5.4 sin parches (sin actualizaciones desde 2020) por un sitio estático en Astro 5 con islas de React 19 en Vercel, reproduciendo con precisión el diseño entregado e iterando sobre vistas previas de Vercel",
+        "55 fichas de tratamiento con JSON-LD MedicalProcedure y FAQ; 588 imágenes en AVIF/WebP y 45 vídeos en AV1/VP9/H.264",
+        "Formulario de contacto en Vercel Functions con la credencial SMTP solo en el servidor; validaciones de build para enlaces rotos, sitemap, páginas huérfanas y paridad con el diseño",
+        "En producción en clinicabarragan.es, con más visitas desde Google y nuevas consultas a través del formulario"
+      ]
+    },
+    {
+      "company": "Island Surf Bali",
+      "role": "Desarrollador Full Stack (Freelance)",
+      "location": "Remoto",
+      "dates": "ago 2026 - sep 2026",
+      "bullets": [
+        "Construí la web de una escuela de surf en Bali a partir de un mockup de alta fidelidad (Next.js 16, React 19, TypeScript, Tailwind CSS v4, MDX en Vercel): enlaces de reserva por WhatsApp y los datos del operador, precios y política de cancelación que revisan GetYourGuide, Viator y TripAdvisor; en producción en islandsurfbali.com",
+        "Sincronización diaria de reseñas de Google (Google Places API, Upstash Redis) que alimenta la sección de reseñas y el JSON-LD; cabeceras de seguridad CSP y HSTS; 79 tests unitarios (Vitest) y 36 tests end-to-end (Playwright, con chequeos de accesibilidad con axe), con presupuesto de Lighthouse en la CI de GitHub Actions"
+      ]
+    },
+    {
+      "company": "Generali Seguros",
+      "role": "Técnico de Soporte IT VIP",
+      "location": "Madrid, España",
+      "dates": "jul 2023 - nov 2026",
+      "context": "Contratado a través de Fractalia (2023-2026) y TCS (2026). En paralelo con Compro Tus Juegos (remoto) desde sep 2026.",
+      "bullets": [
+        "Soporte presencial prioritario a 117 usuarios VIP, incluidos el CEO y directores de departamento, en la sede de Madrid de ~1.000 usuarios: ~20 tickets diarios en ServiceNow (MFA, Microsoft 365, redes, hardware, salas de reuniones); único técnico en la sede durante 2 años",
+        "Participé en la migración de ~600 equipos a Windows 11 con Microsoft Intune y Autopilot; llevé el inventario de ~1.500 activos IT y formé a los técnicos que se incorporaron cuando el equipo pasó de 1 a 4"
+      ]
+    },
+    {
+      "company": "Grupo Decisión Media",
+      "role": "Desarrollador Web (Freelance)",
+      "location": "Madrid, España",
+      "dates": "feb 2023 - jun 2023",
+      "bullets": [
+        "Construí varios sitios WordPress para el grupo, gestioné sus redes sociales (planificación, publicación, gestión de comunidad) y coordiné a 2 personas que editaban y publicaban contenido"
+      ]
+    },
+    {
+      "company": "Compro Tus Juegos",
+      "role": "Desarrollador Full Stack (Freelance)",
+      "location": "Remoto",
+      "dates": "2021 - ago 2026",
+      "bullets": [
+        "Construí la tienda online en WooCommerce y un plugin de WordPress que trae datos de precios de juegos desde PriceCharting",
+        "Gestioné las redes sociales del negocio: fotografía, grabación y edición de vídeo, diseño de posts de Instagram y creación de contenido",
+        "En 2026 empecé como freelance el CRM y la web app descritos arriba, antes de incorporarme en plantilla"
+      ]
+    },
+    {
+      "company": "Ávila VA",
+      "role": "Desarrollador Web Full Stack",
+      "location": "Remoto",
+      "dates": "2021 - 2023",
+      "bullets": [
+        "Webs para clientes de EE. UU. y otros mercados: SEO para un bufete de abogados de Nueva York, tiendas WooCommerce y plataformas de eLearning con LearnDash",
+        "Trabajé en equipos ágiles con sprints de Scrum, tableros Kanban, reuniones diarias (dailies) y entregas iterativas a clientes"
+      ]
+    },
+    {
+      "company": "Retail Manager",
+      "role": "Especialista en Soporte Técnico",
+      "location": "San Juan, Puerto Rico (Remoto)",
+      "dates": "2019 - 2021",
+      "bullets": [
+        "Soporte remoto de TPV en español e inglés para más de 100 clientes en Puerto Rico, República Dominicana y EE. UU.: routers MikroTik y VPN remotas, correcciones de datos directamente en la base SQL del TPV y seguimiento por tickets"
+      ]
+    },
+    {
+      "company": "Valocator",
+      "role": "Desarrollador Web Full Stack",
+      "location": "Florida, EE. UU. (Remoto)",
+      "dates": "2017 - 2021",
+      "bullets": [
+        "Pasé de proyectos para clientes (web, diseño gráfico y tiendas WooCommerce para colegios, pequeños comercios y artistas) a desarrollador principal de la plataforma de la empresa",
+        "Participé en construir una plataforma de 3 sistemas en 3 dominios sobre WordPress Multisite con una base de usuarios común y roles por sistema, incluida la plataforma de formación; migré sitios, mantuve la base de datos MySQL y planifiqué proyectos directamente con los dueños",
+        "Trabajé en equipos ágiles con sprints de Scrum, tableros Kanban, reuniones diarias (dailies) y entregas iterativas"
+      ]
+    },
+    {
+      "company": "Viar",
+      "role": "Desarrollador Web",
+      "location": "Santiago, Chile",
+      "dates": "2016",
+      "bullets": [
+        "Tiendas WooCommerce y landing pages para clientes en Chile, entregadas en unos 3 días por sitio"
+      ]
+    },
+    {
+      "company": "Punto Creativo",
+      "role": "Desarrollador Web",
+      "location": "Valencia, España (Remoto)",
+      "dates": "2015 - 2018",
+      "bullets": [
+        "Tiendas WooCommerce, webs corporativas y landing pages para pymes locales (líneas de taxi, una constructora, ferreterías)"
+      ]
+    },
+    {
+      "company": "High Tech Electrónica",
+      "role": "Desarrollador Web",
+      "location": "Caracas, Venezuela",
+      "dates": "2013 - 2015",
+      "bullets": [
+        "Primer trabajo en informática: webs en WordPress y Joomla para los artistas y clientes de una productora de eventos, además de soporte IT en la oficina y redes sociales"
+      ]
+    }
+  ]
+}
