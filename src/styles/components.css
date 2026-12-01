@@ -35,3 +35,13 @@
   opacity: 0; transform: translateY(6px) rotate(-3deg); transition: opacity .2s ease, transform .25s ease;
 }
 .case-card:hover .case-card__peek, .case-card:focus-visible .case-card__peek { opacity: 1; transform: translateY(0) rotate(-3deg); }
+
+/* AI workflow track */
+.ai-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 10px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 860px) { .ai-track { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.ai-step { border-top: 3px solid color-mix(in srgb, var(--line) 20%, transparent); padding-top: 12px; transition: border-color .2s ease; }
+.ai-step:hover { border-color: var(--ginger); }
+.ai-step--review { border-color: var(--pen); }
+.ai-step__n { display: block; font-size: 13px; font-weight: 800; color: var(--ink-2); }
+.ai-step strong { display: block; margin: 2px 0 4px; font-size: 17px; }
+.ai-step__line { display: block; font-size: 14px; color: var(--ink-2); }
