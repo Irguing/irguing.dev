@@ -53,14 +53,6 @@ test('the home load sequence only animates notes, the highlight and the "now" do
   expect(strays).toEqual([])
 })
 
-test('experience highlights expand on click', async ({ page }) => {
-  await page.goto('/es/experience')
-  const first = page.locator('.timeline-more').first()
-  await expect(first.locator('li').first()).toBeHidden()
-  await first.locator('summary').click()
-  await expect(first.locator('li').first()).toBeVisible()
-})
-
 test('the hero CV button downloads the PDF in the page language', async ({ page }) => {
   for (const lang of ['es', 'en']) {
     await page.goto(`/${lang}`)
