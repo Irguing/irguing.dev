@@ -254,16 +254,17 @@
   background: linear-gradient(90deg, color-mix(in srgb, var(--line) 12%, transparent) 1px, transparent 1px) 0 0 / var(--year) 100%;
 }
 .chart__bar {
-  position: absolute; top: 10px; height: 20px; min-width: 14px; border: 2px solid var(--line); border-radius: 99px; background: var(--ice-bg);
+  position: absolute; top: 10px; height: 20px; min-width: 14px; border: 2px solid var(--line); border-radius: 99px; background: var(--mark);
   transition: transform .2s ease, box-shadow .2s ease;
 }
-.chart__bar--support { background: var(--review-bg); }
-.chart__bar--now { border-color: var(--ginger); background: var(--ginger); }
+/* Support roles are striped, so the three kinds differ by pattern as well as by color. */
+.chart__bar--support, .chart__legend .chart__key--support::before { background: repeating-linear-gradient(135deg, var(--pen) 0 3px, transparent 3px 7px); }
+.chart__bar--now, .chart__legend .chart__key--now::before { border-color: var(--ginger); background: var(--ginger); }
 .chart__row:hover .chart__bar, .chart__row[aria-pressed="true"] .chart__bar { transform: scaleY(1.25); box-shadow: 0 4px 0 var(--ginger); }
 .chart__legend { display: flex; gap: 18px; margin: 12px 0 0 220px; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
 .chart__legend li::before {
   content: ""; display: inline-block; width: 22px; height: 12px; margin-right: 6px; vertical-align: -1px;
-  border: 2px solid var(--line); border-radius: 99px; background: var(--swatch);
+  border: 2px solid var(--line); border-radius: 99px; background: var(--mark);
 }
 .chart__detail { margin-top: 16px; }
 .job__place, .job__context { margin: 0; padding: 0 16px 6px; font-size: 15px; color: var(--ink-2); }

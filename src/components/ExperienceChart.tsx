@@ -22,7 +22,6 @@ export function ExperienceChart({ rows, labels, nowLabel }: { rows: ChartRow[]; 
   const ordered = rows.map((row, index) => ({ row, index })).sort((a, b) => a.row.start - b.row.start || a.row.end - b.row.end)
   const [selected, setSelected] = useState(() => Math.max(0, rows.findIndex((row) => isCurrent(row.entry.dates))))
   const detailId = useId()
-  const swatch = (color: string) => ({ '--swatch': color }) as CSSProperties
 
   return (
     <div className="chart" style={{ '--year': `${100 / (to - from)}%` } as CSSProperties}>
@@ -56,9 +55,9 @@ export function ExperienceChart({ rows, labels, nowLabel }: { rows: ChartRow[]; 
         </ul>
       </div>
       <ul className="chart__legend">
-        <li style={swatch('var(--ginger)')}>{labels.now}</li>
-        <li style={swatch('var(--ice-bg)')}>{labels.dev}</li>
-        <li style={swatch('var(--review-bg)')}>{labels.support}</li>
+        <li className="chart__key--now">{labels.now}</li>
+        <li>{labels.dev}</li>
+        <li className="chart__key--support">{labels.support}</li>
       </ul>
       <div id={detailId} className="chart__detail" aria-live="polite">
         <JobCards key={selected} entries={[rows[selected].entry]} nowLabel={nowLabel} open showPlace />
