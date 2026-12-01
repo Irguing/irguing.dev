@@ -40,8 +40,8 @@ export function ExperienceChart({ rows, labels, nowLabel }: { rows: ChartRow[]; 
                 onClick={() => setSelected(index)}
               >
                 <span className="chart__label">
-                  {row.entry.company}
-                  <span className="sr-only">, {row.entry.dates}</span>
+                  <span className="chart__company">{row.entry.company}</span>
+                  <span className="chart__dates">{row.entry.dates}</span>
                 </span>
                 <span className="chart__track" aria-hidden="true">
                   <span

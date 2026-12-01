@@ -243,18 +243,27 @@
 .chart__tick { position: absolute; bottom: 4px; transform: translateX(-50%); font-size: 13px; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .chart__rows { margin: 0; padding: 0; list-style: none; }
 .chart__row {
-  display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center; width: 100%; min-height: 40px; padding: 0;
+  display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center; width: 100%; min-height: 52px; padding: 0;
   border: 0; border-radius: 10px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+  transition: background-color .2s ease, box-shadow .2s ease;
 }
 .chart__row:focus-visible { outline: 2px solid var(--pen); outline-offset: 2px; }
-.chart__label { padding: 0 12px 0 8px; overflow: hidden; font-size: 15px; white-space: nowrap; text-overflow: ellipsis; }
-.chart__row[aria-pressed="true"] .chart__label { font-weight: 800; }
+/* Every row reads as clickable on hover; the selected one is tinted ginger with a ginger edge. */
+@media (hover: hover) {
+  .chart__row:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); box-shadow: inset 5px 0 0 color-mix(in srgb, var(--ginger) 55%, transparent); }
+}
+.chart__row[aria-pressed="true"] { background: var(--ginger-bg); box-shadow: inset 5px 0 0 var(--ginger); }
+.chart__label { display: grid; min-width: 0; padding: 0 12px 0 16px; }
+.chart__company, .chart__dates { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.chart__company { font-size: 15px; font-weight: 600; }
+.chart__dates { font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.chart__row[aria-pressed="true"] .chart__company { font-weight: 800; }
 .chart__track {
-  position: relative; height: 40px;
+  position: relative; height: 52px;
   background: linear-gradient(90deg, color-mix(in srgb, var(--line) 12%, transparent) 1px, transparent 1px) 0 0 / var(--year) 100%;
 }
 .chart__bar {
-  position: absolute; top: 10px; height: 20px; min-width: 14px; border: 2px solid var(--line); border-radius: 99px; background: var(--mark);
+  position: absolute; top: 16px; height: 20px; min-width: 14px; border: 2px solid var(--line); border-radius: 99px; background: var(--mark);
   transition: transform .2s ease, box-shadow .2s ease;
 }
 /* Support roles are striped, so the three kinds differ by pattern as well as by color. */
