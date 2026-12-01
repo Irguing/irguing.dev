@@ -6,7 +6,6 @@
   .intro .note span { animation: note-write .7s steps(28, end) both; animation-delay: calc(var(--step, 1) * .7s - .1s); }
   .intro mark { animation: mark-paint .6s ease-out 1s both; }
   /* The current job's dot pulses three times, then stays still. */
-  .timeline-now::before { animation: now-pulse 2.4s ease-out 3; }
   .intro .job__now::before { animation: now-pulse 2.4s ease-out 3; }
 }
 @keyframes note-line { from { transform: scaleY(0); } to { transform: scaleY(1); } }

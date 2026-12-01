@@ -4,14 +4,26 @@ import { isCurrent, type ExperienceEntry } from '@/data/experience'
  * Recent jobs on the home page: one native <details> card each, so they open without JavaScript.
  * The current job is tinted ginger and labelled "now"; its dot pulses three times on load (motion.css).
  */
-export function JobCards({ entries, nowLabel }: { entries: ExperienceEntry[]; nowLabel: string }) {
+export function JobCards({
+  entries,
+  nowLabel,
+  open = false,
+  showPlace = false,
+}: {
+  entries: ExperienceEntry[]
+  nowLabel: string
+  /** Render the cards already open (the selected job under the /experience chart). */
+  open?: boolean
+  /** Show the location and the context line before the highlights (/experience). */
+  showPlace?: boolean
+}) {
   return (
     <ul className="jobs">
       {entries.map((entry) => {
         const now = isCurrent(entry.dates)
         return (
           <li key={`${entry.company}-${entry.dates}`}>
-            <details className={now ? 'job job--now' : 'job'}>
+            <details className={now ? 'job job--now' : 'job'} open={open}>
               <summary>
                 <span className="job__when">{entry.dates}</span>
                 <span className="job__who">
@@ -25,6 +37,8 @@ export function JobCards({ entries, nowLabel }: { entries: ExperienceEntry[]; no
                   </svg>
                 </span>
               </summary>
+              {showPlace ? <p className="job__place">{entry.location}</p> : null}
+              {showPlace && entry.context ? <p className="job__context">{entry.context}</p> : null}
               <ul className="job__more">
                 {entry.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
               </ul>
