@@ -182,7 +182,7 @@
   .job__when { font-size: 15px; }
   .job__who { grid-column: 2; }
   .job__chev { grid-column: 3; grid-row: 1; }
-  .job__more { padding: 0 22px 20px 230px; }
+  .job__more { padding: 0 22px 20px 210px; }
 }
 @supports (interpolate-size: allow-keywords) {
   @media (prefers-reduced-motion: no-preference) {
