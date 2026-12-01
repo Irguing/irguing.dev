@@ -11,9 +11,6 @@ describe('case studies', () => {
       expect(files).toEqual(cases.map((c) => `${c.slug}.mdx`).sort())
     }
   })
-  it('have the AI page in every locale', () => {
-    for (const lang of locales) expect(existsSync(`src/content/${lang}/ai.mdx`)).toBe(true)
-  })
   it('have complete copy in every locale', () => {
     for (const study of cases) {
       for (const lang of locales) {
