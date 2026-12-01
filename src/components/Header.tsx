@@ -6,17 +6,15 @@ import { ThemeToggle } from './ThemeToggle'
 
 export function Header({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   return (
-    <header className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-6">
-      <Link href={`/${lang}`} className="font-display text-xl">
-        irguing<span className="text-accent">.</span>dev
-      </Link>
-      <nav aria-label={dict.a11y.mainNav} className="flex items-center gap-2 text-sm text-muted sm:gap-4">
-        <Link href={`/${lang}#work`} className="hover:text-fg">{dict.nav.work}</Link>
-        <Link href={`/${lang}/ai`} className="hover:text-fg">{dict.nav.ai}</Link>
-        <Link href={`/${lang}/experience`} className="hidden hover:text-fg sm:inline">{dict.nav.experience}</Link>
+    <header className="shell flex flex-wrap items-center justify-between gap-x-4 py-4">
+      <Link href={`/${lang}`} className="nav-link -ml-1.5 text-lg font-extrabold">Irguing Frautes</Link>
+      <nav aria-label={dict.a11y.mainNav} className="flex items-center gap-1 text-[15px] font-medium sm:gap-3">
+        <Link href={`/${lang}#work`} className="nav-link">{dict.nav.work}</Link>
+        <Link href={`/${lang}/ai`} className="nav-link">{dict.nav.ai}</Link>
+        <Link href={`/${lang}/experience`} className="nav-link hidden sm:inline-flex">{dict.nav.experience}</Link>
+        <Link href={`/${lang}/cv`} className="nav-link">{dict.nav.cv}</Link>
         <LangSwitch current={lang} label={dict.a11y.switchLang} />
         <ThemeToggle labels={dict.theme} />
-        <Link href={`/${lang}/cv`} className="rounded-full bg-fg px-4 py-2.5 font-semibold text-bg">{dict.nav.cv}</Link>
       </nav>
     </header>
   )
