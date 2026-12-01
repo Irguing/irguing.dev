@@ -36,6 +36,12 @@ export const notes: Record<Locale, Partial<Record<NoteId, string>>> = {
     'case.ctj': 'calificar lotes para Miami pasó de días a horas; adiós a las hojas de cálculo',
     'case.clinica-barragan': 'el WordPress llevaba sin parches desde 2020; en una web sanitaria eso pesa',
     'case.island-surf-bali': 'reservas por WhatsApp: sin formularios ni datos personales que guardar',
+    'ai.step1': 'lo que queda fuera también se escribe',
+    'ai.step2': 'cada paso dice cómo comprobar que funciona',
+    'ai.step3': 'el agente que construye no tiene que adivinar nada',
+    'ai.step4': 'primero el test, y tiene que fallar',
+    'ai.step5': 'la corrección vuelve a Construir, con la línea y el arreglo',
+    'ai.step6': 'nada está terminado hasta leer la salida',
   },
   en: {
     'hero.scan': 'on staff since September 2026; before that, freelancing for CTJ since 2021',
@@ -47,6 +53,12 @@ export const notes: Record<Locale, Partial<Record<NoteId, string>>> = {
     'case.ctj': 'grading lots for Miami went from days to hours; goodbye, spreadsheets',
     'case.clinica-barragan': "the WordPress hadn't been patched since 2020; on a healthcare site that matters",
     'case.island-surf-bali': 'bookings over WhatsApp: no forms and no personal data to store',
+    'ai.step1': 'what stays out gets written down too',
+    'ai.step2': 'every step says how to prove it works',
+    'ai.step3': 'the building agent never has to guess',
+    'ai.step4': 'test first, and it has to fail',
+    'ai.step5': 'the fix goes back to Build, with the line and the change',
+    'ai.step6': 'nothing is done until the output is read',
   },
 }
 
