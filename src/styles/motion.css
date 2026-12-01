@@ -1,0 +1,38 @@
+/* Motion.
+   One orchestrated moment: on the home page the margin notes write themselves in order and the
+   lead's highlight is painted. Everything else moves only in answer to the user. */
+@media (prefers-reduced-motion: no-preference) {
+  .intro .note::before { animation: note-line .35s ease-out both; animation-delay: calc(var(--step, 1) * .7s - .2s); }
+  .intro .note span { animation: note-write .7s steps(28, end) both; animation-delay: calc(var(--step, 1) * .7s - .1s); }
+  .intro mark { animation: mark-paint .6s ease-out 1s both; }
+  /* The current job's dot pulses three times, then stays still. */
+  .timeline-now::before { animation: now-pulse 2.4s ease-out 3; }
+  .intro .job__now::before { animation: now-pulse 2.4s ease-out 3; }
+}
+@keyframes note-line { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes note-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes mark-paint { from { background-size: 0% 40%; } to { background-size: 100% 40%; } }
+@keyframes now-pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ginger) 60%, transparent); }
+  70%, 100% { box-shadow: 0 0 0 10px transparent; }
+}
+
+/* Reading progress on case pages: scroll-driven, no JavaScript. Hidden where unsupported. */
+.reading-progress { display: none; }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reading-progress {
+      display: block; position: fixed; inset: 0 0 auto 0; z-index: 40; height: 4px; background: var(--ginger);
+      transform-origin: 0 50%; animation: reading linear both; animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes reading { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Card screenshot -> case hero (React <ViewTransition share="morph">). */
+::view-transition-group(.morph) { animation-duration: 400ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

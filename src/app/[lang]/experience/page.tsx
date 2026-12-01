@@ -3,7 +3,8 @@ import { langFrom } from '@/i18n/params'
 import { getDictionary } from '@/i18n/get-dictionary'
 import { pageMetadata } from '@/seo/metadata'
 import { experience } from '@/data/experience'
-import { ExperienceList } from '@/components/ExperienceList'
+import { Section } from '@/components/Section'
+import { Timeline } from '@/components/Timeline'
 
 type Props = { params: Promise<{ lang: string }> }
 
@@ -17,10 +18,14 @@ export default async function ExperiencePage({ params }: Props) {
   const lang = await langFrom(params)
   const dict = getDictionary(lang)
   return (
-    <section className="mx-auto max-w-3xl px-6 pb-16 pt-6">
-      <h1 className="font-display text-5xl sm:text-6xl">{dict.experience.title}</h1>
-      <p className="mt-5 text-lg text-muted">{dict.experience.intro}</p>
-      <div className="mt-12"><ExperienceList entries={experience[lang]} withBullets headingLevel={2} /></div>
-    </section>
+    <div className="shell pb-16">
+      <Section labelledBy="experience-title">
+        <h1 id="experience-title" className="page-title">{dict.experience.title}</h1>
+        <p className="lead mt-4">{dict.experience.intro}</p>
+        <div className="mt-10">
+          <Timeline entries={experience[lang]} moreLabel={dict.experience.more} expandable headingLevel={2} />
+        </div>
+      </Section>
+    </div>
   )
 }

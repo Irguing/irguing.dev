@@ -43,3 +43,6 @@ next-env.d.ts
 /test-results/
 /playwright-report/
 /.lighthouseci/
+
+# visual review screenshots (scripts/review-screenshots.mjs)
+/.review

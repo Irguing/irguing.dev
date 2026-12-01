@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#111110"/>
-  <text x="21" y="47" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#f3efe7">i</text>
-  <circle cx="41" cy="43" r="5" fill="#ff6a2b"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="26" fill="#f2a56b"/><g transform="translate(14 14) scale(.72)"><line x1="26" y1="46" x2="26" y2="80" stroke="#121b30" stroke-width="15" stroke-linecap="round"/><circle cx="26" cy="24" r="10" fill="#121b30"/><path d="M58 80V40a16 16 0 0 1 16-16h2" stroke="#121b30" stroke-width="15" stroke-linecap="round" fill="none"/><line x1="46" y1="48" x2="72" y2="48" stroke="#121b30" stroke-width="13" stroke-linecap="round"/></g></svg>

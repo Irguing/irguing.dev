@@ -1,0 +1,19 @@
+/* MDX prose of the case studies and the AI page, plus the SVG diagrams inside it. */
+.prose { line-height: 1.7; }
+.prose > p, .prose > ul, .prose > ol, .prose > h2 { max-width: 64ch; }
+.prose h2 { font-weight: 800; font-size: 1.75rem; letter-spacing: -0.02em; margin: 2.5rem 0 1rem; }
+.prose p, .prose ul, .prose ol, .prose figure { margin: 1rem 0; }
+.prose ul { list-style: disc; padding-left: 1.25rem; }
+.prose ol { list-style: decimal; padding-left: 1.25rem; }
+.prose li { margin: 0.4rem 0; }
+.prose strong { font-weight: 700; }
+.prose a { color: var(--pen); text-decoration: underline; text-underline-offset: 3px; }
+.prose code { font-size: 0.9em; border: 1px solid color-mix(in srgb, var(--line) 25%, transparent); border-radius: 4px; padding: 0 0.25rem; }
+
+/* Diagrams */
+.dg-box { fill: var(--paper); stroke: color-mix(in srgb, var(--line) 35%, transparent); stroke-width: 1.5; }
+.dg-box-accent { fill: var(--ginger-bg); stroke: var(--ginger); stroke-width: 2; }
+.dg-line { fill: none; stroke: var(--ink-2); stroke-width: 1.5; }
+.dg-arrow { fill: var(--ink-2); }
+.dg-text { fill: var(--ink); font: 700 14px var(--font-hanken), system-ui, sans-serif; }
+.dg-sub { fill: var(--ink-2); font: 400 12px var(--font-hanken), system-ui, sans-serif; }

@@ -1,12 +1,13 @@
 import type { Locale } from '@/i18n/config'
 
 export type CaseSlug = 'ctj' | 'clinica-barragan' | 'island-surf-bali'
-export type CaseTone = 'ctj' | 'clinica' | 'surf'
+/** Visual weight of the case card: one featured case, then a tinted one and an outlined one. */
+export type CaseVariant = 'featured' | 'tinted' | 'outline'
 
 export type CaseStudy = {
   slug: CaseSlug
   name: string
-  tone: CaseTone
+  variant: CaseVariant
   liveUrl: string | null
   stack: string[]
   image: { src: string; width: number; height: number }
@@ -17,7 +18,7 @@ export const cases: CaseStudy[] = [
   {
     slug: 'ctj',
     name: 'Compro Tus Juegos',
-    tone: 'ctj',
+    variant: 'featured',
     liveUrl: 'https://app.comprotusjuegos.com',
     stack: ['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL (Neon)', 'Vercel', 'PHP', 'Perfex CRM', 'MariaDB', 'eBay APIs', 'WhatsApp Cloud API'],
     image: { src: '/images/work/ctj.png', width: 1440, height: 900 },
@@ -41,7 +42,7 @@ export const cases: CaseStudy[] = [
   {
     slug: 'clinica-barragan',
     name: 'Clínica Barragán',
-    tone: 'clinica',
+    variant: 'tinted',
     liveUrl: 'https://clinicabarragan.es',
     stack: ['Astro 5', 'React 19', 'Vercel', 'Vercel Functions', 'JSON-LD', 'AVIF / WebP'],
     image: { src: '/images/work/clinica-barragan.png', width: 1440, height: 900 },
@@ -65,7 +66,7 @@ export const cases: CaseStudy[] = [
   {
     slug: 'island-surf-bali',
     name: 'Island Surf Bali',
-    tone: 'surf',
+    variant: 'outline',
     liveUrl: 'https://islandsurfbali.com',
     stack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'MDX', 'Upstash Redis', 'Google Places API', 'Vitest', 'Playwright', 'GitHub Actions'],
     image: { src: '/images/work/island-surf-bali.png', width: 1440, height: 900 },
@@ -90,4 +91,10 @@ export const cases: CaseStudy[] = [
 
 export function getCase(slug: string): CaseStudy | undefined {
   return cases.find((c) => c.slug === slug)
+}
+
+/** The case after `slug`, looping back to the first one. */
+export function nextCase(slug: CaseSlug): CaseStudy {
+  const index = cases.findIndex((c) => c.slug === slug)
+  return cases[(index + 1) % cases.length]
 }

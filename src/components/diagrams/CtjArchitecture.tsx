@@ -19,12 +19,12 @@ export function CtjArchitecture({ lang }: { lang: 'es' | 'en' }) {
       <text className="dg-text" x="65" y="75" textAnchor="middle">{l.customers}</text>
       <rect className="dg-box" x="160" y="30" width="150" height="70" rx="10" />
       <text className="dg-text" x="235" y="60" textAnchor="middle">Web app</text>
-      <text className="dg-sub" x="235" y="82" textAnchor="middle">Next.js · Vercel</text>
+      <text className="dg-sub" x="235" y="82" textAnchor="middle">Next.js, Vercel</text>
       <rect className="dg-box-accent" x="350" y="40" width="140" height="60" rx="10" />
       <text className="dg-text" x="420" y="75" textAnchor="middle">{l.hub}</text>
       <rect className="dg-box" x="530" y="30" width="180" height="70" rx="10" />
       <text className="dg-text" x="620" y="60" textAnchor="middle">CRM</text>
-      <text className="dg-sub" x="620" y="82" textAnchor="middle">Perfex · MariaDB</text>
+      <text className="dg-sub" x="620" y="82" textAnchor="middle">Perfex, MariaDB</text>
       <rect className="dg-box" x="160" y="170" width="150" height="60" rx="10" />
       <text className="dg-text" x="235" y="196" textAnchor="middle">PostgreSQL</text>
       <text className="dg-sub" x="235" y="216" textAnchor="middle">Neon</text>

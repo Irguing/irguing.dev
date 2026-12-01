@@ -16,7 +16,13 @@ export function ThemeToggle({ labels }: { labels: { toDark: string; toLight: str
 
   function toggle() {
     const next = theme === 'light' ? 'dark' : 'light'
-    document.documentElement.dataset.theme = next
+    const root = document.documentElement
+    // layout.css cross-fades colors only while this attribute is set, so the first paint never animates.
+    root.dataset.themeAnim = ''
+    root.dataset.theme = next
+    window.setTimeout(() => {
+      delete root.dataset.themeAnim
+    }, 400)
     try {
       localStorage.setItem('theme', next)
     } catch {
@@ -31,7 +37,7 @@ export function ThemeToggle({ labels }: { labels: { toDark: string; toLight: str
       aria-label={label}
       title={label}
       data-testid="theme-toggle"
-      className="grid size-11 place-items-center rounded-full border border-line text-lg hover:border-fg"
+      className="theme-toggle grid size-11 place-items-center rounded-full border-[1.5px] border-line text-lg"
     >
       <span aria-hidden="true">{theme === 'light' ? '☾' : '☀'}</span>
     </button>
