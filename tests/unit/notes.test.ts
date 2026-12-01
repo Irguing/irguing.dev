@@ -17,4 +17,8 @@ describe('margin notes', () => {
       }
     }
   })
+  it('include the case section notes approved on 2026-12-01', () => {
+    const ids = ['case.ctj.problem', 'case.clinica-barragan.build', 'case.island-surf-bali.problem'] as const
+    for (const lang of locales) for (const id of ids) expect(notes[lang][id], `${lang} ${id}`).toBeTruthy()
+  })
 })
