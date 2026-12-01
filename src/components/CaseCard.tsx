@@ -1,27 +1,39 @@
+import { ViewTransition } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import type { Locale } from '@/i18n/config'
 import type { CaseStudy } from '@/content/cases'
 
-export function CaseCard({ study, lang, featured = false }: { study: CaseStudy; lang: Locale; featured?: boolean }) {
+/**
+ * The whole card is the link. The screenshot shares its view-transition name with the case
+ * page's hero image, so navigating morphs one into the other.
+ */
+export function CaseCard({ study, lang, peek }: { study: CaseStudy; lang: Locale; peek: string }) {
   const copy = study.copy[lang]
+  const featured = study.variant === 'featured'
   return (
-    <Link
-      href={`/${lang}/work/${study.slug}`}
-      className={`group block rounded-2xl border p-5 transition-transform hover:-translate-y-0.5 ${featured ? 'md:col-span-2' : ''}`}
-      style={{ background: study.variant === 'tinted' ? 'var(--ice-bg)' : study.variant === 'featured' ? 'var(--ginger-bg)' : 'transparent' }}
-    >
-      <p className="text-sm text-muted">{copy.period}</p>
-      <h3 className="mt-1 font-display text-2xl">{study.name}</h3>
-      <p className="mt-2 text-muted">{copy.tagline}</p>
-      <Image
-        src={study.image.src}
-        alt={copy.imageAlt}
-        width={study.image.width}
-        height={study.image.height}
-        sizes={featured ? '(min-width: 768px) 640px, 100vw' : '(min-width: 768px) 320px, 100vw'}
-        className="mt-4 rounded-lg border border-line"
-      />
+    <Link href={`/${lang}/work/${study.slug}`} className={`case-card case-card--${study.variant}`}>
+      <ViewTransition name={`case-shot-${study.slug}`} share="morph" default="none">
+        <div className="case-card__shot">
+          <Image
+            src={study.image.src}
+            alt={copy.imageAlt}
+            width={study.image.width}
+            height={study.image.height}
+            sizes={featured ? '(min-width: 860px) 700px, 100vw' : '(min-width: 860px) 340px, 100vw'}
+          />
+        </div>
+      </ViewTransition>
+      <h3 className="case-card__name">{study.name}</h3>
+      <p className="case-card__tagline">{copy.tagline}</p>
+      {featured ? (
+        <p className="case-card__meta">
+          {copy.role}
+          <br />
+          {copy.period}
+        </p>
+      ) : null}
+      <span className="case-card__peek" aria-hidden="true">{peek}</span>
     </Link>
   )
 }

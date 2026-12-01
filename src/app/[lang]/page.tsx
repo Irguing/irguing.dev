@@ -20,7 +20,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Home({ params }: Props) {
   const lang = await langFrom(params)
   const dict = getDictionary(lang)
-  const [featured, ...rest] = cases
   return (
     <>
       <section className="mx-auto max-w-5xl px-6 pb-16 pt-10 sm:pt-16">
@@ -37,9 +36,8 @@ export default async function Home({ params }: Props) {
 
       <section id="work" className="mx-auto max-w-5xl scroll-mt-8 px-6 py-12">
         <h2 className="font-display text-4xl">{dict.home.workTitle}</h2>
-        <div className="mt-8 grid gap-4 md:grid-cols-2">
-          <CaseCard study={featured} lang={lang} featured />
-          {rest.map((study) => <CaseCard key={study.slug} study={study} lang={lang} />)}
+        <div className="case-grid mt-8">
+          {cases.map((study) => <CaseCard key={study.slug} study={study} lang={lang} peek={dict.work.peek} />)}
         </div>
       </section>
 
