@@ -1,31 +1,48 @@
 import { CtjArchitecture } from '../../../components/diagrams/CtjArchitecture'
 import { EventHubFlow } from '../../../components/diagrams/EventHubFlow'
+import { CaseSection } from '../../../components/mdx/CaseSection'
+import { Pieces, Piece } from '../../../components/mdx/Pieces'
+
+<CaseSection lang="es" note="case.ctj.problem">
 
 ## El problema
 
 Compro Tus Juegos compra y vende videojuegos y consolas retro. La operación se llevaba a mano entre WhatsApp, Excel y Google Sheets: cotizar, inventariar, preparar lotes y vender en eBay eran tareas manuales y desconectadas.
 
+</CaseSection>
+
+<CaseSection lang="es">
+
 ## Qué construí
 
 <CtjArchitecture lang="es" />
 
-- **Web app de cotización y venta** (Next.js, React, TypeScript, Prisma, PostgreSQL en Neon, Vercel): cotizador de juegos y consolas, catálogo, carrito y checkout que deriva a WhatsApp, y analítica del embudo de conversión por cohortes.
-- **CRM a medida sobre Perfex** (PHP, MySQL/MariaDB): inventario, órdenes de compra y venta, pagos, recibos PDF y operaciones en lote, con 49 versiones de esquema y sus migraciones.
-- **Integración con eBay** mediante sus APIs oficiales con OAuth 2.0: publicación y retiro masivo desde el inventario, y ventas y mensajes de vuelta en el CRM.
-- **Bandeja omnicanal** dentro del CRM que reemplazó a ManyChat: WhatsApp Cloud API, mensajes de eBay y campañas de remarketing con baja voluntaria.
-- **Hub de eventos** entre la web app y el CRM:
-
 <EventHubFlow lang="es" />
 
-Cada evento se guarda de forma idempotente, se reintenta desde una cola con cron y tiene carga de datos históricos, así que el cliente ve en la web el estado real de su orden.
+<Pieces>
+  <Piece title="Web app de cotización y venta" stack={['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL (Neon)', 'Vercel']}>Cotizador de juegos y consolas, catálogo, carrito y checkout que deriva a WhatsApp, y analítica del embudo de conversión por cohortes.</Piece>
+  <Piece title="CRM a medida sobre Perfex" stack={['PHP', 'Perfex CRM', 'MySQL/MariaDB']}>Inventario, órdenes de compra y venta, pagos, recibos PDF y operaciones en lote, con 49 versiones de esquema y sus migraciones.</Piece>
+  <Piece title="Integración con eBay" stack={['eBay APIs', 'OAuth 2.0']}>Mediante sus APIs oficiales con OAuth 2.0: publicación y retiro masivo desde el inventario, y ventas y mensajes de vuelta en el CRM.</Piece>
+  <Piece title="Bandeja omnicanal" stack={['WhatsApp Cloud API']}>Dentro del CRM, reemplazó a ManyChat: WhatsApp Cloud API, mensajes de eBay y campañas de remarketing con baja voluntaria.</Piece>
+  <Piece accent title="Hub de eventos">Entre la web app y el CRM. Cada evento se guarda de forma idempotente, se reintenta desde una cola con cron y tiene carga de datos históricos, así que el cliente ve en la web el estado real de su orden.</Piece>
+</Pieces>
+
+</CaseSection>
+
+<CaseSection lang="es">
 
 ## Cómo trabajo aquí
 
 Como único desarrollador, defino la arquitectura, la hoja de ruta técnica y las prioridades con los socios, y administro la infraestructura en Vercel, GitHub y Neon. Empecé como freelance en 2021 y estoy en plantilla desde septiembre de 2026.
 
+</CaseSection>
+
+<CaseSection lang="es">
+
 ## Resultados
 
-- Toda la operación pasa por el CRM, con unos 10 usuarios diarios.
-- Calificar lotes para envío a Miami pasó de días a horas, y las hojas de cálculo desaparecieron.
+- Toda la operación pasa por el CRM.
+- Las hojas de cálculo desaparecieron.
 - La integración con eBay está en producción desde octubre de 2026.
-- La web app tiene unos 969 tests automatizados.
+
+</CaseSection>

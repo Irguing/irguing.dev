@@ -1,16 +1,33 @@
+import { CaseSection } from '../../../components/mdx/CaseSection'
+import { Pieces, Piece } from '../../../components/mdx/Pieces'
+
+<CaseSection lang="es" note="case.island-surf-bali.problem">
+
 ## El problema
 
 La escuela tenía una web hecha con un constructor genérico. Necesitaba convertir visitas en reservas y mostrar lo que revisan los marketplaces de actividades: precios, política de cancelación, datos del operador y un contacto verificable.
 
+</CaseSection>
+
+<CaseSection lang="es">
+
 ## Qué construí
 
-- Una web en **Next.js 16** con React 19, TypeScript, Tailwind CSS v4 y MDX, desplegada en Vercel a partir de un mockup de alta fidelidad.
-- Enlaces de reserva por **WhatsApp** con el mensaje ya preparado según la sección, sin formularios ni datos personales que guardar.
-- Una **sincronización diaria de reseñas de Google** (Google Places API y Upstash Redis) que alimenta la sección de reseñas y el JSON-LD.
-- Cabeceras de seguridad **CSP y HSTS**.
-- **79 tests unitarios** con Vitest y **36 tests end-to-end** con Playwright, incluidos chequeos de accesibilidad con axe, y un presupuesto de Lighthouse en la CI de GitHub Actions.
+<Pieces>
+  <Piece accent title="Reservas por WhatsApp" stack={['WhatsApp']}>Enlaces con el mensaje ya preparado según la sección, sin formularios ni datos personales que guardar.</Piece>
+  <Piece title="Web en Next.js 16" stack={['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'MDX']}>Desplegada en Vercel a partir de un mockup de alta fidelidad.</Piece>
+  <Piece title="Reseñas de Google sincronizadas" stack={['Google Places API', 'Upstash Redis']}>Una sincronización diaria que alimenta la sección de reseñas y el JSON-LD.</Piece>
+  <Piece title="Cabeceras de seguridad" stack={['CSP', 'HSTS']}>Cabeceras de seguridad CSP y HSTS.</Piece>
+  <Piece title="Tests y CI" stack={['Vitest', 'Playwright', 'axe', 'GitHub Actions']}>79 tests unitarios y 36 end-to-end, incluidos chequeos de accesibilidad con axe, y un presupuesto de Lighthouse en la CI de GitHub Actions.</Piece>
+</Pieces>
+
+</CaseSection>
+
+<CaseSection lang="es">
 
 ## Resultados
 
 - En producción en islandsurfbali.com.
 - Reservas por WhatsApp desde cualquier sección, con la información que piden GetYourGuide, Viator y TripAdvisor a la vista.
+
+</CaseSection>

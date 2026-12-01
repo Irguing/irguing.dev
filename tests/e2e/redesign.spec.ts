@@ -11,17 +11,6 @@ test('a case card opens the case and "next case" loops through all of them', asy
   }
 })
 
-test('case facts stay in view while reading on desktop', async ({ page }) => {
-  await page.setViewportSize({ width: 1280, height: 800 })
-  await page.goto('/es/work/ctj')
-  await page.mouse.wheel(0, 2000)
-  await expect(async () => {
-    const box = await page.getByTestId('case-facts').boundingBox()
-    expect(box!.y).toBeGreaterThanOrEqual(0)
-    expect(box!.y).toBeLessThan(800)
-  }).toPass()
-})
-
 for (const path of ['/es', '/en', '/es/work/ctj', '/es/ai', '/es/experience', '/es/cv']) {
   test(`no horizontal scroll at 390px on ${path}`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 })

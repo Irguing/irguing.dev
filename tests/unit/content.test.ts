@@ -35,3 +35,20 @@ describe('case order', () => {
     expect(cases.map((c) => nextCase(c.slug).slug)).toEqual(['clinica-barragan', 'island-surf-bali', 'ctj'])
   })
 })
+
+describe('case stats', () => {
+  it('have 2 or 3 tiles, the same count in every locale and nothing empty', () => {
+    for (const study of cases) {
+      const counts = locales.map((lang) => study.stats[lang].length)
+      expect(new Set(counts).size, study.slug).toBe(1)
+      expect(counts[0], study.slug).toBeGreaterThanOrEqual(2)
+      expect(counts[0], study.slug).toBeLessThanOrEqual(3)
+      for (const lang of locales) {
+        for (const stat of study.stats[lang]) {
+          expect(stat.value.trim(), `${study.slug} ${lang}`).not.toBe('')
+          expect(stat.label.trim(), `${study.slug} ${lang}`).not.toBe('')
+        }
+      }
+    }
+  })
+})

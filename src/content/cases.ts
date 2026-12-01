@@ -3,6 +3,8 @@ import type { Locale } from '@/i18n/config'
 export type CaseSlug = 'ctj' | 'clinica-barragan' | 'island-surf-bali'
 /** Visual weight of the case card: one featured case, then a tinted one and an outlined one. */
 export type CaseVariant = 'featured' | 'tinted' | 'outline'
+/** A figure shown big under the screenshot. Every value comes from the case's own text. */
+export type CaseStat = { value: string; label: string }
 
 export type CaseStudy = {
   slug: CaseSlug
@@ -11,6 +13,7 @@ export type CaseStudy = {
   liveUrl: string | null
   stack: string[]
   image: { src: string; width: number; height: number }
+  stats: Record<Locale, CaseStat[]>
   copy: Record<Locale, { tagline: string; summary: string; role: string; period: string; imageAlt: string }>
 }
 
@@ -22,6 +25,18 @@ export const cases: CaseStudy[] = [
     liveUrl: 'https://app.comprotusjuegos.com',
     stack: ['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL (Neon)', 'Vercel', 'PHP', 'Perfex CRM', 'MariaDB', 'eBay APIs', 'WhatsApp Cloud API'],
     image: { src: '/images/work/ctj.png', width: 1440, height: 900 },
+    stats: {
+      es: [
+        { value: 'días → horas', label: 'calificar lotes para envío a Miami' },
+        { value: '~969', label: 'tests automatizados en la web app' },
+        { value: '~10', label: 'usuarios diarios en el CRM' },
+      ],
+      en: [
+        { value: 'days → hours', label: 'grading lots for shipment to Miami' },
+        { value: '~969', label: 'automated tests in the web app' },
+        { value: '~10', label: 'daily users on the CRM' },
+      ],
+    },
     copy: {
       es: {
         tagline: 'Web app, CRM e integraciones con eBay y WhatsApp',
@@ -46,6 +61,18 @@ export const cases: CaseStudy[] = [
     liveUrl: 'https://clinicabarragan.es',
     stack: ['Astro 5', 'React 19', 'Vercel', 'Vercel Functions', 'JSON-LD', 'AVIF / WebP'],
     image: { src: '/images/work/clinica-barragan.png', width: 1440, height: 900 },
+    stats: {
+      es: [
+        { value: '55', label: 'fichas de tratamiento con JSON-LD' },
+        { value: '588', label: 'imágenes en AVIF y WebP' },
+        { value: '45', label: 'vídeos en AV1, VP9 y H.264' },
+      ],
+      en: [
+        { value: '55', label: 'treatment pages with JSON-LD' },
+        { value: '588', label: 'images in AVIF and WebP' },
+        { value: '45', label: 'videos in AV1, VP9 and H.264' },
+      ],
+    },
     copy: {
       es: {
         tagline: 'De un WordPress sin parches a Astro',
@@ -70,6 +97,16 @@ export const cases: CaseStudy[] = [
     liveUrl: 'https://islandsurfbali.com',
     stack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'MDX', 'Upstash Redis', 'Google Places API', 'Vitest', 'Playwright', 'GitHub Actions'],
     image: { src: '/images/work/island-surf-bali.png', width: 1440, height: 900 },
+    stats: {
+      es: [
+        { value: '79', label: 'tests unitarios con Vitest' },
+        { value: '36', label: 'tests end-to-end con Playwright y axe' },
+      ],
+      en: [
+        { value: '79', label: 'unit tests with Vitest' },
+        { value: '36', label: 'end-to-end tests with Playwright and axe' },
+      ],
+    },
     copy: {
       es: {
         tagline: 'Reservas por WhatsApp y una web lista para los marketplaces',

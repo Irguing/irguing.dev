@@ -17,3 +17,11 @@
 .dg-arrow { fill: var(--ink-2); }
 .dg-text { fill: var(--ink); font: 700 14px var(--font-hanken), system-ui, sans-serif; }
 .dg-sub { fill: var(--ink-2); font: 400 12px var(--font-hanken), system-ui, sans-serif; }
+
+/* Each diagram is drawn twice (Figure.tsx): the narrow, stacked SVG below 640px, the wide one above. */
+.dg-wide { display: block; }
+.dg-narrow { display: none; max-width: 360px; margin-inline: auto; }
+@media (max-width: 639.98px) {
+  .dg-wide { display: none; }
+  .dg-narrow { display: block; }
+}
