@@ -123,6 +123,18 @@
 .case-facts__stack li { border: 1px solid color-mix(in srgb, var(--line) 35%, transparent); border-radius: 99px; padding: 1px 8px; font-size: 12.5px; }
 .case-facts__live { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 14px; border-radius: 99px; background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none; }
 .case-aside .note { margin-top: 32px; }
+/* "What I built" cards inside the case MDX (Pieces.tsx). .prose sets list and paragraph styles, hence .prose here. */
+.pieces { display: grid; gap: 14px; margin: 24px 0; }
+@media (min-width: 700px) {
+  .pieces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .piece--accent { grid-column: 1 / -1; }
+}
+.piece { border: 1.5px solid color-mix(in srgb, var(--line) 22%, transparent); border-radius: 16px; padding: 16px 18px; }
+.piece--accent { border-color: transparent; background: var(--ginger-bg); }
+.piece h3 { margin: 0 0 6px; font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
+.prose .piece p { margin: 0; max-width: none; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+.prose .piece__stack { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0 0; padding: 0; list-style: none; }
+.prose .piece__stack li { margin: 0; border: 1px solid color-mix(in srgb, var(--line) 35%, transparent); border-radius: 99px; padding: 0 8px; font-size: 12.5px; }
 .next-case { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 40px; border-radius: 18px; padding: 20px 24px; background: var(--ice-bg); color: var(--ink); text-decoration: none; }
 .next-case small { display: block; font-size: 14px; color: var(--ink-2); }
 .next-case strong { font-size: 22px; }
