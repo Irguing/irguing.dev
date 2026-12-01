@@ -10,7 +10,7 @@ import { Section } from '@/components/Section'
 import { noteFor } from '@/components/MarginNote'
 import { CaseCard } from '@/components/CaseCard'
 import { AiAccordion } from '@/components/AiAccordion'
-import { Timeline } from '@/components/Timeline'
+import { JobCards } from '@/components/JobCards'
 import { ContactBlock } from '@/components/ContactBlock'
 
 type Props = { params: Promise<{ lang: string }> }
@@ -45,7 +45,7 @@ export default async function Home({ params }: Props) {
 
       <Section labelledBy="experience-title" note={noteFor(lang, 'home.experience')}>
         <h2 id="experience-title" className="section-title">{dict.home.experienceTitle}</h2>
-        <Timeline entries={experience[lang].slice(0, 4)} moreLabel={dict.experience.more} />
+        <JobCards entries={experience[lang].slice(0, 4)} nowLabel={dict.home.now} />
         <Link href={`/${lang}/experience`} className="more-link">{dict.home.experienceLink}</Link>
       </Section>
 
