@@ -26,6 +26,11 @@
 }
 .nav-link:hover, .nav-link:focus-visible { background-size: calc(100% - 12px) 2px; }
 
+/* Brand: the "if" mark inherits the text color; only the dot of the i keeps the logo's orange. */
+.brand { gap: 10px; }
+.brand__mark { flex: none; }
+.brand__dot { fill: var(--logo-dot); }
+
 .theme-toggle { transition: transform .4s cubic-bezier(.3, 1.5, .5, 1); }
 .theme-toggle:active { transform: rotate(-40deg) scale(.92); }
 /* Colors cross-fade only while ThemeToggle sets data-theme-anim, never on the first paint. */
