@@ -1,1 +1,13 @@
 /* Component styles. Each redesign task appends its block below. */
+
+/* Hero */
+.hero { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 860px) { .hero { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 44px; } }
+.hero-role { margin: 0; font-size: 17px; font-weight: 700; }
+.hero-title { margin: 10px 0 18px; max-width: 16ch; font-size: clamp(44px, 5.2vw, 74px); font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+.hero-photo { position: relative; margin: 0; width: 100%; max-width: 340px; justify-self: center; }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px 22px 22px 110px; outline: 3px solid var(--ginger); outline-offset: 6px; }
+.hero-photo-note { margin: 16px 0 0; }
+@media (min-width: 860px) {
+  .hero-photo-note { position: absolute; left: -30px; bottom: -46px; margin: 0; transform: rotate(-4deg); background: var(--paper); padding: 4px 8px 4px 16px; }
+}
