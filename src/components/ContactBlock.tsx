@@ -16,8 +16,8 @@ export function ContactBlock({ lang, dict }: { lang: Locale; dict: Dictionary })
         <p>{dict.contact.body}</p>
         <ul className="contact-links">
           <li><a href={`mailto:${contact.email}`} className="contact-link contact-link--primary">{dict.contact.email}</a></li>
-          <li><a href={contact.linkedin} className="contact-link">{dict.contact.linkedin}</a></li>
-          <li><a href={contact.github} className="contact-link">{dict.contact.github}</a></li>
+          <li><a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="contact-link">{dict.contact.linkedin}</a></li>
+          <li><a href={contact.github} target="_blank" rel="noopener noreferrer" className="contact-link">{dict.contact.github}</a></li>
           <li><a href={cvFile(lang)} download hrefLang={lang} className="contact-link">{dict.contact.cv}</a></li>
         </ul>
       </div>

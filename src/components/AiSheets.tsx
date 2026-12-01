@@ -24,7 +24,7 @@ export function AiSheets({ lang, steps }: { lang: Locale; steps: { name: string;
             <p className="sheet-step__detail">{step.detail}</p>
             <figure className={`sheet${variant}`}>
               <figcaption className="sheet__file">
-                <a href={`${EXAMPLE_URL}/${sheet.file}`}>{sheet.file}</a>
+                <a href={`${EXAMPLE_URL}/${sheet.file}`} target="_blank" rel="noopener noreferrer">{sheet.file}</a>
               </figcaption>
               <pre className="sheet__body">
                 {sheet.lines.map((line, j) => (

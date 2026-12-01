@@ -12,3 +12,18 @@ test('every internal link answers 200', async ({ page, request }) => {
     expect(response.status(), href).toBe(200)
   }
 })
+
+const pages = ['/es', '/en', '/es/ai', '/es/experience', '/es/cv', '/es/work/ctj', '/es/work/clinica-barragan', '/es/work/island-surf-bali']
+
+for (const path of pages) {
+  test(`external links on ${path} open in a new tab`, async ({ page }) => {
+    await page.goto(path)
+    const links = await page.locator('a[href^="http"]').evaluateAll((as) =>
+      as.map((a) => ({ href: a.getAttribute('href'), target: a.getAttribute('target'), rel: a.getAttribute('rel') ?? '' })),
+    )
+    for (const link of links) {
+      expect(link.target, link.href!).toBe('_blank')
+      expect(link.rel, link.href!).toContain('noopener')
+    }
+  })
+}

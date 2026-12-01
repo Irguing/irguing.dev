@@ -60,7 +60,7 @@ export const cases: CaseStudy[] = [
     variant: 'tinted',
     liveUrl: 'https://clinicabarragan.es',
     stack: ['Astro 5', 'React 19', 'Vercel', 'Vercel Functions', 'JSON-LD', 'AVIF / WebP'],
-    image: { src: '/images/work/clinica-barragan.png', width: 1440, height: 900 },
+    image: { src: '/images/work/clinica-barragan-medicina.png', width: 1440, height: 900 },
     stats: {
       es: [
         { value: '55', label: 'fichas de tratamiento con JSON-LD' },
@@ -79,14 +79,14 @@ export const cases: CaseStudy[] = [
         summary: 'Rediseño y migración de la web de una clínica de cirugía y medicina estética en Madrid, sin perder SEO y reproduciendo el diseño con precisión.',
         role: 'Desarrollador full stack (freelance)',
         period: 'sep – nov 2026',
-        imageAlt: 'Página de inicio de clinicabarragan.es',
+        imageAlt: 'Sección de medicina estética de clinicabarragan.es, con seis tratamientos en una rejilla',
       },
       en: {
         tagline: 'From unpatched WordPress to Astro',
         summary: "Redesign and migration of a Madrid cosmetic surgery clinic's website, keeping its SEO and building the design to the pixel.",
         role: 'Full stack developer (freelance)',
         period: 'Sep – Nov 2026',
-        imageAlt: 'Home page of clinicabarragan.es',
+        imageAlt: 'The aesthetic medicine section of clinicabarragan.es, with six treatments in a grid',
       },
     },
   },
