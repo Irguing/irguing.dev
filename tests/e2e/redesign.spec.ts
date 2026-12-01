@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import { notes } from '../../src/content/notes'
 
 test('a case card opens the case and "next case" loops through all of them', async ({ page }) => {
   await page.goto('/es')
@@ -64,5 +65,14 @@ test('the hero CV button downloads the PDF in the page language', async ({ page 
   for (const lang of ['es', 'en']) {
     await page.goto(`/${lang}`)
     await expect(page.locator('main .cv-button').first()).toHaveAttribute('href', `/cv/cv-irguing-frautes-dev-${lang}.pdf`)
+  }
+})
+
+test('every approved home note is rendered', async ({ page }) => {
+  await page.goto('/es')
+  const homeIds = Object.keys(notes.es).filter((id) => !id.startsWith('case.'))
+  for (const id of homeIds) {
+    const text = notes.es[id as keyof typeof notes.es]!
+    await expect(page.getByText(text, { exact: true })).toHaveCount(1)
   }
 })

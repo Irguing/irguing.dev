@@ -20,8 +20,28 @@ export type NoteId = (typeof noteIds)[number]
  * (Task 17); a missing note renders nothing, never a filler.
  */
 export const notes: Record<Locale, Partial<Record<NoteId, string>>> = {
-  es: {},
-  en: {},
+  es: {
+    'hero.scan': 'en plantilla desde septiembre de 2026; antes, freelance para CTJ desde 2021',
+    'hero.photo': 'este soy yo, en casa, en Madrid',
+    'home.work': 'empieza por CTJ: ahí soy el único desarrollador y todo está en producción',
+    'home.ai': 'el paso que más me importa es revisar: quien escribe el código no lo aprueba',
+    'home.experience': 'de webs en WordPress en Caracas (2013) a la plataforma completa de un negocio',
+    'contact.cat': 'y este es Link (por Zelda), adorablemente loco',
+    'case.ctj': 'calificar lotes para Miami pasó de días a horas; adiós a las hojas de cálculo',
+    'case.clinica-barragan': 'el WordPress llevaba sin parches desde 2020; en una web sanitaria eso pesa',
+    'case.island-surf-bali': 'reservas por WhatsApp: sin formularios ni datos personales que guardar',
+  },
+  en: {
+    'hero.scan': 'on staff since September 2026; before that, freelancing for CTJ since 2021',
+    'hero.photo': 'this is me, at home in Madrid',
+    'home.work': "start with CTJ: I'm the only developer there and all of it is in production",
+    'home.ai': 'the step I care about most is review: whoever writes the code never approves it',
+    'home.experience': 'from WordPress sites in Caracas (2013) to the whole platform of a business',
+    'contact.cat': 'and this is Link (named after Zelda), adorably crazy',
+    'case.ctj': 'grading lots for Miami went from days to hours; goodbye, spreadsheets',
+    'case.clinica-barragan': "the WordPress hadn't been patched since 2020; on a healthcare site that matters",
+    'case.island-surf-bali': 'bookings over WhatsApp: no forms and no personal data to store',
+  },
 }
 
 export const getNote = (lang: Locale, id: NoteId): string | undefined => notes[lang][id]
