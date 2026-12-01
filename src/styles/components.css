@@ -35,6 +35,15 @@
   opacity: 0; transform: translateY(6px) rotate(-3deg); transition: opacity .2s ease, transform .25s ease;
 }
 .case-card:hover .case-card__peek, .case-card:focus-visible .case-card__peek { opacity: 1; transform: translateY(0) rotate(-3deg); }
+/* The featured card spans both rows; its screenshot box grows to fill what the two cards beside it add.
+   The shot stays whole at the top (contain) and the space below takes the CTJ site's own background
+   (#070a09, sampled from ctj.png), so it reads as the page going on. After the base .case-card rules
+   on purpose, so display:flex wins over display:block. */
+@media (min-width: 860px) {
+  .case-card--featured { display: flex; flex-direction: column; }
+  .case-card--featured .case-card__shot { flex: 1 1 auto; aspect-ratio: auto; min-height: 0; background: #070a09; }
+  .case-card--featured .case-card__shot img { object-fit: contain; object-position: top; }
+}
 
 /* AI workflow accordion. Below 1100px the steps stack vertically and open downwards;
    from 1100px they sit in a row and the open one takes five parts of the width. */
