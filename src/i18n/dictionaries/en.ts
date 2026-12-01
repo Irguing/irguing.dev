@@ -36,16 +36,17 @@ export const en: Dictionary = {
     aiIntro:
       'I work with AI agents like a small team: I decide what gets built and when it ships; the agents execute, and the one that writes the code is never the one that approves it.',
     aiSteps: [
-      { name: 'Spec', line: "What, why and what's out of scope" },
-      { name: 'Plan', line: 'Small tasks, each with its test command' },
-      { name: 'Handoff', line: 'A written brief for the agent' },
-      { name: 'Build', line: "Test-first wherever there's logic" },
-      { name: 'Review', line: 'Another agent, against the plan' },
-      { name: 'Verify', line: 'Run it and read the output' },
+      { name: 'Spec', detail: "What we're building, why, its limits and what's out of scope. No code until I approve it." },
+      { name: 'Plan', detail: 'The spec split into small tasks, each with its files, its steps and the command that proves it works.' },
+      { name: 'Handoff', detail: 'A written brief for the building agent: context, what to read first, known traps and what will be checked.' },
+      { name: 'Build', detail: "One agent implements, test-first wherever there's logic." },
+      { name: 'Review', detail: 'Another agent reviews the delivery against the plan and the project contract, and writes the corrections down: the exact code, the rule it breaks and the fix.' },
+      { name: 'Verify', detail: 'Commands run and output read before anything is called done.' },
     ],
     aiLink: 'See the full method',
     experienceTitle: 'Recent experience',
     experienceLink: 'See all experience, since 2013',
+    now: 'now',
   },
   work: {
     role: 'My role',

@@ -34,16 +34,17 @@ export const es = {
     aiIntro:
       'Trabajo con agentes de IA como con un equipo pequeño: yo decido qué se construye y cuándo se publica; los agentes ejecutan, y el que escribe el código nunca es el que lo aprueba.',
     aiSteps: [
-      { name: 'Especificación', line: 'Qué, por qué y qué queda fuera' },
-      { name: 'Plan', line: 'Tareas pequeñas con su comando de prueba' },
-      { name: 'Handoff', line: 'Encargo escrito para el agente' },
-      { name: 'Construir', line: 'Tests primero donde hay lógica' },
-      { name: 'Revisar', line: 'Otro agente, contra el plan' },
-      { name: 'Verificar', line: 'Ejecutar y leer la salida' },
+      { name: 'Especificación', detail: 'Qué se construye, por qué, sus límites y lo que queda fuera. No se escribe código hasta que la apruebo.' },
+      { name: 'Plan', detail: 'La especificación dividida en tareas pequeñas, cada una con sus archivos, sus pasos y el comando que demuestra que funciona.' },
+      { name: 'Handoff', detail: 'Un encargo escrito para el agente que construye: contexto, qué leer primero, trampas conocidas y qué se va a revisar.' },
+      { name: 'Construir', detail: 'Un agente implementa, con los tests primero donde hay lógica.' },
+      { name: 'Revisar', detail: 'Otro agente revisa la entrega contra el plan y el contrato del proyecto, y deja las correcciones por escrito: el código exacto, la regla que rompe y el arreglo.' },
+      { name: 'Verificar', detail: 'Se ejecutan los comandos y se lee la salida antes de dar nada por terminado.' },
     ],
     aiLink: 'Ver el método completo',
     experienceTitle: 'Experiencia reciente',
     experienceLink: 'Ver toda la experiencia, desde 2013',
+    now: 'ahora',
   },
   work: {
     role: 'Mi rol',
