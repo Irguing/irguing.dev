@@ -12,6 +12,8 @@
   --ice-bg: #1B2C3E;
   --mark: #2B4766;
   --line: #EEF2F8;
+  --ginger-on-ink: #A3561C;
+  --review-bg: #29324E;
   color-scheme: dark;
 }
 
@@ -26,6 +28,8 @@
   --ice-bg: #E8F4FB;
   --mark: #B9DDF2;
   --line: #16213A;
+  --ginger-on-ink: #E9A26A;
+  --review-bg: #DDE1F9;
   color-scheme: light;
 }
 
