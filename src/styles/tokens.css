@@ -1,0 +1,38 @@
+/* Color tokens. tests/unit/tokens.test.ts checks every text/background pair against WCAG AA.
+   --ginger is never a text color on --paper (it fails AA): it is only a fill, with --on-ginger text. */
+:root,
+[data-theme="dark"] {
+  --paper: #131A2C;
+  --ink: #EEF2F8;
+  --ink-2: #B7C0D3;
+  --pen: #9DB0FF;
+  --ginger: #E9A26A;
+  --on-ginger: #16213A;
+  --ginger-bg: #3A2A1F;
+  --ice-bg: #1B2C3E;
+  --mark: #2B4766;
+  --line: #EEF2F8;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --paper: #FFFFFF;
+  --ink: #16213A;
+  --ink-2: #3A4257;
+  --pen: #2846D8;
+  --ginger: #E9A26A;
+  --on-ginger: #16213A;
+  --ginger-bg: #FCEBDD;
+  --ice-bg: #E8F4FB;
+  --mark: #B9DDF2;
+  --line: #16213A;
+  color-scheme: light;
+}
+
+/* Legacy names still used by pages not yet redesigned. Removed in Task 14. */
+:root {
+  --bg: var(--paper);
+  --fg: var(--ink);
+  --muted: var(--ink-2);
+  --accent: var(--pen);
+}

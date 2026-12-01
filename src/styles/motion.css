@@ -1,0 +1,5 @@
+/* Motion. Task 11 adds the home load sequence, the reading bar and the view-transition morph. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
