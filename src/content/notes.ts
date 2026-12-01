@@ -11,6 +11,12 @@ export const noteIds = [
   'case.ctj',
   'case.clinica-barragan',
   'case.island-surf-bali',
+  'ai.step1',
+  'ai.step2',
+  'ai.step3',
+  'ai.step4',
+  'ai.step5',
+  'ai.step6',
 ] as const
 
 export type NoteId = (typeof noteIds)[number]
