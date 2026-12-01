@@ -20,7 +20,7 @@ export default async function ExperiencePage({ params }: Props) {
     <section className="mx-auto max-w-3xl px-6 pb-16 pt-6">
       <h1 className="font-display text-5xl sm:text-6xl">{dict.experience.title}</h1>
       <p className="mt-5 text-lg text-muted">{dict.experience.intro}</p>
-      <div className="mt-12"><ExperienceList entries={experience[lang]} withBullets /></div>
+      <div className="mt-12"><ExperienceList entries={experience[lang]} withBullets headingLevel={2} /></div>
     </section>
   )
 }

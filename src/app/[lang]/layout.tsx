@@ -33,7 +33,8 @@ export default async function LangLayout({ children, params }: { children: React
         <main id="main">{children}</main>
         <Footer dict={dict} />
         <PersonJsonLd lang={lang} />
-        <Analytics />
+        {/* The analytics script only exists on Vercel; elsewhere it is a 404 and a console error. */}
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   )
