@@ -1,0 +1,20 @@
+import { AiLoop } from '../../components/diagrams/AiLoop'
+
+I work with AI agents like a small team: I decide what gets built and when it ships; the agents execute, and the one that writes the code is never the one that approves it.
+
+<AiLoop lang="en" />
+
+## The loop
+
+1. **Spec.** What we're building, why, its limits and what's out of scope. No code until I approve it.
+2. **Plan.** The spec split into small tasks, each with its files, its steps and the command that proves it works.
+3. **Handoff.** A written brief for the building agent: context, what to read first, known traps and what will be checked.
+4. **Build.** One agent implements, test-first wherever there's logic.
+5. **Review.** Another agent reviews the delivery against the plan and the project contract, and writes the corrections down: the exact code, the rule it breaks and the fix.
+6. **Verify.** Commands run and output read before anything is called done.
+
+## The tools
+
+Claude Code and Codex as agents, an `AGENTS.md` contract per project, MCP servers and persistent memory between sessions with Engram.
+
+The full method, with templates and an example, is in [ai-dev-workflow](https://github.com/Irguing/ai-dev-workflow).

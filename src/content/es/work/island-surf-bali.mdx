@@ -1,0 +1,16 @@
+## El problema
+
+La escuela tenía una web hecha con un constructor genérico. Necesitaba convertir visitas en reservas y mostrar lo que revisan los marketplaces de actividades: precios, política de cancelación, datos del operador y un contacto verificable.
+
+## Qué construí
+
+- Una web en **Next.js 16** con React 19, TypeScript, Tailwind CSS v4 y MDX, desplegada en Vercel a partir de un mockup de alta fidelidad.
+- Enlaces de reserva por **WhatsApp** con el mensaje ya preparado según la sección, sin formularios ni datos personales que guardar.
+- Una **sincronización diaria de reseñas de Google** (Google Places API y Upstash Redis) que alimenta la sección de reseñas y el JSON-LD.
+- Cabeceras de seguridad **CSP y HSTS**.
+- **79 tests unitarios** con Vitest y **36 tests end-to-end** con Playwright, incluidos chequeos de accesibilidad con axe, y un presupuesto de Lighthouse en la CI de GitHub Actions.
+
+## Resultados
+
+- En producción en islandsurfbali.com.
+- Reservas por WhatsApp desde cualquier sección, con la información que piden GetYourGuide, Viator y TripAdvisor a la vista.

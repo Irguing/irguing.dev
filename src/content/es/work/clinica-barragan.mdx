@@ -1,0 +1,16 @@
+## El problema
+
+La clínica tenía un WordPress 5.4 sin actualizar desde 2020: un riesgo de seguridad para un sitio sanitario y una web que no reflejaba el diseño nuevo que había preparado su diseñadora.
+
+## Qué construí
+
+- Un sitio estático en **Astro 5** con islas de **React 19**, desplegado en Vercel y reproducido con precisión a partir del diseño, iterando sobre las vistas previas de Vercel.
+- **55 fichas de tratamiento** con datos estructurados JSON-LD (`MedicalProcedure` y FAQ).
+- **588 imágenes** en AVIF y WebP, y **45 vídeos** en AV1, VP9 y H.264.
+- Un formulario de contacto en Vercel Functions, con la credencial SMTP solo en el servidor.
+- Validaciones en el build: enlaces rotos, sitemap, páginas huérfanas y paridad con el diseño.
+
+## Resultados
+
+- En producción en clinicabarragan.es, sin un CMS sin parches expuesto a internet.
+- Más visitas desde Google y nuevas consultas a través del formulario.

@@ -1,0 +1,20 @@
+import { AiLoop } from '../../components/diagrams/AiLoop'
+
+Trabajo con agentes de IA como con un equipo pequeño: yo decido qué se construye y cuándo se publica; los agentes ejecutan, y el que escribe el código nunca es el que lo aprueba.
+
+<AiLoop lang="es" />
+
+## El ciclo
+
+1. **Especificación.** Qué se construye, por qué, sus límites y lo que queda fuera. No se escribe código hasta que la apruebo.
+2. **Plan.** La especificación dividida en tareas pequeñas, cada una con sus archivos, sus pasos y el comando que demuestra que funciona.
+3. **Handoff.** Un encargo escrito para el agente que construye: contexto, qué leer primero, trampas conocidas y qué se va a revisar.
+4. **Construir.** Un agente implementa, con los tests primero donde hay lógica.
+5. **Revisar.** Otro agente revisa la entrega contra el plan y el contrato del proyecto, y deja las correcciones por escrito: el código exacto, la regla que rompe y el arreglo.
+6. **Verificar.** Se ejecutan los comandos y se lee la salida antes de dar nada por terminado.
+
+## Las herramientas
+
+Claude Code y Codex como agentes, un contrato `AGENTS.md` por proyecto, servidores MCP y memoria persistente entre sesiones con Engram.
+
+El método completo, con plantillas y un ejemplo, está en [ai-dev-workflow](https://github.com/Irguing/ai-dev-workflow).
