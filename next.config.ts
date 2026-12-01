@@ -23,7 +23,7 @@ const nextConfig: NextConfig = {
   pageExtensions: ['ts', 'tsx', 'mdx'],
   poweredByHeader: false,
   experimental: { globalNotFound: true },
-  images: { remotePatterns: [] },
+  images: { remotePatterns: [], formats: ['image/avif', 'image/webp'] },
   // The create-next-app template enables cacheComponents and partialPrefetching. They are left
   // off on purpose: the site is fully static (generateStaticParams + dynamicParams = false), and
   // cacheComponents rejects dynamicParams. Tailwind v4 is compiled by this Turbopack loader
