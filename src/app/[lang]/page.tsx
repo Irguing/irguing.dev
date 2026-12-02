@@ -9,6 +9,7 @@ import { Hero } from '@/components/Hero'
 import { Section } from '@/components/Section'
 import { noteFor } from '@/components/MarginNote'
 import { CaseCard } from '@/components/CaseCard'
+import { TechSection } from '@/components/TechSection'
 import { AiAccordion } from '@/components/AiAccordion'
 import { JobCards } from '@/components/JobCards'
 import { ContactBlock } from '@/components/ContactBlock'
@@ -35,6 +36,8 @@ export default async function Home({ params }: Props) {
           {cases.map((study) => <CaseCard key={study.slug} study={study} lang={lang} peek={dict.work.peek} />)}
         </div>
       </Section>
+
+      <TechSection lang={lang} dict={dict} />
 
       <Section labelledBy="ai-title" note={noteFor(lang, 'home.ai')}>
         <h2 id="ai-title" className="section-title">{dict.home.aiTitle}</h2>

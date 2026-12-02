@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect, devices } from '@playwright/test'
 import { notes } from '../../src/content/notes'
 
 test('a case card opens the case and "next case" loops through all of them', async ({ page }) => {
@@ -122,4 +122,22 @@ test('every approved AI step note is rendered on /ai', async ({ page }) => {
     const text = notes.es[id as keyof typeof notes.es]!
     await expect(page.getByText(text, { exact: true })).toHaveCount(1)
   }
+})
+
+test('the technologies section follows Casos, with 16 tiles and Azure in progress', async ({ page }) => {
+  for (const [lang, learning] of [['es', 'en curso'], ['en', 'in progress']]) {
+    await page.goto(`/${lang}`)
+    expect(await page.locator('#work').evaluate((el) => el.nextElementSibling?.id)).toBe('tech')
+    await expect(page.locator('#tech .tech-wall > li')).toHaveCount(16)
+    await expect(page.locator('#tech .tech-item', { hasText: 'Azure' }).locator('.tech-learning')).toHaveText(learning)
+  }
+})
+
+test('on a touch screen the wall shows every name', async ({ browser }) => {
+  const context = await browser.newContext({ ...devices['Pixel 7'], baseURL: 'http://localhost:3000' })
+  const page = await context.newPage()
+  await page.goto('/es')
+  const opacities = await page.locator('#tech .tech-tile__name').evaluateAll((els) => els.map((el) => getComputedStyle(el).opacity))
+  expect(opacities).toEqual(Array(16).fill('1'))
+  await context.close()
 })
