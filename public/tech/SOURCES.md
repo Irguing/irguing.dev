@@ -62,3 +62,12 @@ Added by hand from each brand's own brand or press page. Initials badges come fr
 
 | File | Brand | Source | Retrieved | Terms |
 |---|---|---|---|---|
+| openai.svg | OpenAI (Blossom) | https://openai.com/brand (Blossom path taken unmodified from the page's Blossom_Light.svg, guides removed) | 2026-12-02 | Allowed when it relates to OpenAI services; unmodified, no implied endorsement, not more prominent than own name |
+| phpunit.svg | PHPUnit | initials badge (only official SVG is the "phpunit" wordmark, unreadable at 16 px) | 2026-12-02 | No logo terms published on phpunit.de |
+| learndash.svg | LearnDash | initials badge | 2026-12-02 | No brand page or logo terms (learndash.com redirects to Liquid Web) |
+| perfex.svg | Perfex CRM | initials badge | 2026-12-02 | perfexcrm.com unreachable (TLS certificate error); no terms read |
+| microsoft365.svg | Microsoft 365 | initials badge | 2026-12-02 | Microsoft icons only for architecture diagrams, training or documentation |
+| intune.svg | Microsoft Intune | initials badge | 2026-12-02 | Microsoft icons only for architecture diagrams, training or documentation |
+| activedirectory.svg | Active Directory (Entra ID) | initials badge | 2026-12-02 | Microsoft icons only for architecture diagrams, training or documentation |
+| sccm.svg | Configuration Manager (SCCM) | initials badge | 2026-12-02 | Microsoft icons only for architecture diagrams, training or documentation |
+| servicenow.svg | ServiceNow | initials badge | 2026-12-02 | Brand and trademark pages refuse automated access (403); no terms read |
