@@ -315,3 +315,34 @@
 .job__place, .job__context { margin: 0; padding: 0 16px 6px; font-size: 15px; color: var(--ink-2); }
 .job__context { font-style: italic; }
 @media (min-width: 860px) { .job__place, .job__context { padding-left: 210px; padding-right: 22px; } }
+
+/* Tech: a wall of 16 brand-colour tiles, then the rest by group. Tiles stay light in both themes
+   so black logos (Next.js, Vercel, GitHub, Prisma) always read. */
+.tech-wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 12px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 860px) { .tech-wall { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+.tech-tile { display: grid; justify-items: center; gap: 8px; }
+.tech-tile__card {
+  display: grid; place-items: center; width: 100%; aspect-ratio: 1; border-radius: 18px;
+  background: var(--tile); border: 1.5px solid color-mix(in srgb, var(--line) 15%, transparent);
+  box-shadow: 0 6px 0 var(--ginger-bg); transition: transform .2s ease, box-shadow .2s ease;
+}
+.tech-tile:nth-child(3n) .tech-tile__card { box-shadow: 0 6px 0 var(--ice-bg); }
+.tech-tile:hover .tech-tile__card { transform: translateY(-4px); box-shadow: 0 10px 0 var(--ginger); }
+.tech-tile__card img { width: 38px; height: 38px; }
+.tech-tile__name { font-size: 12px; font-weight: 700; color: var(--ink-2); text-align: center; opacity: 0; transition: opacity .2s ease; }
+.tech-tile:hover .tech-tile__name { opacity: 1; }
+@media (hover: none) { .tech-tile__name { opacity: 1; } }
+
+.tech-groups { display: grid; gap: 12px; margin: 34px 0 0; }
+.tech-group { display: grid; gap: 4px 16px; }
+@media (min-width: 860px) { .tech-group { grid-template-columns: 150px minmax(0, 1fr); } }
+.tech-group dt { padding-top: 3px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.tech-group dd { margin: 0; }
+.tech-group ul { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; padding: 0; list-style: none; }
+.tech-item { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; }
+.tech-item img { width: 16px; height: 16px; filter: grayscale(1); opacity: .7; transition: filter .2s ease, opacity .2s ease; }
+.tech-item:hover img { filter: none; opacity: 1; }
+/* Dark theme: icons stay light grey, even on hover (several logos are black). */
+[data-theme="dark"] .tech-item img,
+[data-theme="dark"] .tech-item:hover img { filter: grayscale(1) brightness(0) invert(.8); opacity: 1; }
+.tech-learning { padding: 1px 8px; border-radius: 99px; background: var(--ginger); color: var(--on-ginger); font-size: 11px; font-weight: 800; }
