@@ -47,6 +47,22 @@ export const es = {
     experienceTitle: 'Experiencia reciente',
     experienceLink: 'Ver toda la experiencia, desde 2013',
     now: 'ahora',
+    techTitle: 'Tecnologías',
+    techIntro:
+      'Lo que uso para construir y mantener en producción: arriba, mi día a día; debajo, todo lo demás que he usado en proyectos reales.',
+    techLearning: 'en curso',
+    techGroups: {
+      frontend: 'Frontend',
+      data: 'Datos',
+      testing: 'Testing',
+      infra: 'Infraestructura',
+      integrations: 'Integraciones',
+      ai: 'IA',
+      commerce: 'E-commerce y CMS',
+      design: 'Diseño y vídeo',
+      support: 'Soporte IT',
+      work: 'Forma de trabajo',
+    },
   },
   work: {
     role: 'Mi rol',

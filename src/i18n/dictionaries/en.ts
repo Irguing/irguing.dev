@@ -49,6 +49,22 @@ export const en: Dictionary = {
     experienceTitle: 'Recent experience',
     experienceLink: 'See all experience, since 2013',
     now: 'now',
+    techTitle: 'Technologies',
+    techIntro:
+      "What I use to build and run software in production: my everyday stack on top, everything else I've used in real projects below.",
+    techLearning: 'in progress',
+    techGroups: {
+      frontend: 'Frontend',
+      data: 'Data',
+      testing: 'Testing',
+      infra: 'Infrastructure',
+      integrations: 'Integrations',
+      ai: 'AI',
+      commerce: 'E-commerce and CMS',
+      design: 'Design and video',
+      support: 'IT support',
+      work: 'Ways of working',
+    },
   },
   work: {
     role: 'My role',

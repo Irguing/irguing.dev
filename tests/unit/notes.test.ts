@@ -21,4 +21,7 @@ describe('margin notes', () => {
     const ids = ['case.ctj.problem', 'case.clinica-barragan.build', 'case.island-surf-bali.problem'] as const
     for (const lang of locales) for (const id of ids) expect(notes[lang][id], `${lang} ${id}`).toBeTruthy()
   })
+  it('include the technologies note approved on 2026-12-02', () => {
+    for (const lang of locales) expect(notes[lang]['home.tech'], lang).toBeTruthy()
+  })
 })
