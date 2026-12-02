@@ -25,6 +25,7 @@
   transition: background-size .25s ease;
 }
 .nav-link:hover, .nav-link:focus-visible { background-size: calc(100% - 12px) 2px; }
+.nav-link--icon { justify-content: center; min-width: 44px; }
 
 /* Brand: the "if" mark inherits the text color; only the dot of the i keeps the logo's orange. */
 .brand { gap: 10px; }

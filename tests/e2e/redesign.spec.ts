@@ -60,6 +60,15 @@ test('the hero GitHub button sits next to the CV button and opens the profile', 
   }
 })
 
+test('the header links to GitHub on every page, with an accessible name', async ({ page }) => {
+  for (const [path, name] of [['/es', 'GitHub (se abre en una pestaña nueva)'], ['/en/ai', 'GitHub (opens in a new tab)'], ['/es/work/ctj', 'GitHub (se abre en una pestaña nueva)']]) {
+    await page.goto(path)
+    const link = page.getByRole('navigation').getByRole('link', { name })
+    await expect(link).toBeVisible()
+    await expect(link).toHaveAttribute('href', 'https://github.com/Irguing')
+  }
+})
+
 test('every approved home note is rendered', async ({ page }) => {
   await page.goto('/es')
   const homeIds = Object.keys(notes.es).filter((id) => !id.startsWith('case.') && !id.startsWith('ai.'))

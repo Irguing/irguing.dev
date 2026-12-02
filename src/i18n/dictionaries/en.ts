@@ -16,6 +16,7 @@ export const en: Dictionary = {
     skip: 'Skip to content',
     mainNav: 'Main navigation',
     switchLang: 'Leer en español',
+    github: 'GitHub (opens in a new tab)',
   },
   nav: { work: 'Work', ai: 'AI', experience: 'Experience', cv: 'CV' },
   theme: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme' },

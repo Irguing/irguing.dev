@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import type { Locale } from '@/i18n/config'
 import type { Dictionary } from '@/i18n/dictionaries/es'
+import contact from '@/data/contact.json'
+import { GitHubMark } from './GitHubButton'
 import { LangSwitch } from './LangSwitch'
 import { ThemeToggle } from './ThemeToggle'
 
@@ -21,6 +23,9 @@ export function Header({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         <Link href={`/${lang}/ai`} className="nav-link">{dict.nav.ai}</Link>
         <Link href={`/${lang}/experience`} className="nav-link hidden sm:inline-flex">{dict.nav.experience}</Link>
         <Link href={`/${lang}/cv`} className="nav-link">{dict.nav.cv}</Link>
+        <a href={contact.github} target="_blank" rel="noopener noreferrer" className="nav-link nav-link--icon" aria-label={dict.a11y.github}>
+          <GitHubMark size={20} />
+        </a>
         <LangSwitch current={lang} label={dict.a11y.switchLang} />
         <ThemeToggle labels={dict.theme} />
       </nav>

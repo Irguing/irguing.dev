@@ -14,6 +14,7 @@ export const es = {
     skip: 'Saltar al contenido',
     mainNav: 'Navegación principal',
     switchLang: 'Read in English',
+    github: 'GitHub (se abre en una pestaña nueva)',
   },
   nav: { work: 'Casos', ai: 'IA', experience: 'Experiencia', cv: 'CV' },
   theme: { toDark: 'Cambiar a tema oscuro', toLight: 'Cambiar a tema claro' },
