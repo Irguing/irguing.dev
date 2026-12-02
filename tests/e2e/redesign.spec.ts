@@ -141,3 +141,20 @@ test('on a touch screen the wall shows every name', async ({ browser }) => {
   expect(opacities).toEqual(Array(16).fill('1'))
   await context.close()
 })
+
+// The photo note has an opaque background. It must sit fully below the photo and its 9px outline
+// (outline-offset 6 + 3), even when it wraps to two lines, and stay inside the hero section.
+for (const lang of ['es', 'en']) {
+  test(`the photo note never covers the photo nor leaves the hero (${lang})`, async ({ page }) => {
+    for (const width of [860, 1000, 1280, 2450]) {
+      await page.setViewportSize({ width, height: 900 })
+      await page.goto(`/${lang}`)
+      const box = await page.evaluate(() => {
+        const rect = (selector: string) => document.querySelector(selector)!.getBoundingClientRect()
+        return { img: rect('.hero-photo img').bottom, noteTop: rect('.hero-photo-note').top, noteBottom: rect('.hero-photo-note').bottom, section: rect('section').bottom }
+      })
+      expect(box.noteTop, `${width}px: note top vs photo outline`).toBeGreaterThanOrEqual(box.img + 9)
+      expect(box.noteBottom, `${width}px: note bottom vs hero`).toBeLessThanOrEqual(box.section)
+    }
+  })
+}

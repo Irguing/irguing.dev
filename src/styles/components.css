@@ -9,8 +9,10 @@
 .hero-photo { position: relative; margin: 0; width: 100%; max-width: 340px; justify-self: center; }
 .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px 22px 22px 110px; outline: 3px solid var(--ginger); outline-offset: 6px; }
 .hero-photo-note { margin: 16px 0 0; }
+/* In the flow, below the photo: a second line grows down instead of up over the photo, and the
+   hero keeps room for it. The 20px top margin clears the 9px outline even with the -4deg tilt. */
 @media (min-width: 860px) {
-  .hero-photo-note { position: absolute; left: -30px; bottom: -46px; margin: 0; transform: rotate(-4deg); background: var(--paper); padding: 4px 8px 4px 16px; }
+  .hero-photo-note { width: fit-content; margin: 20px 0 0 -30px; transform: rotate(-4deg); background: var(--paper); padding: 4px 8px 4px 16px; }
 }
 
 /* Case cards: hierarchy, not three identical boxes */
