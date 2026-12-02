@@ -320,7 +320,9 @@
    so black logos (Next.js, Vercel, GitHub, Prisma) always read. */
 .tech-wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 12px; margin: 0; padding: 0; list-style: none; }
 @media (min-width: 860px) { .tech-wall { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
-.tech-tile { display: grid; justify-items: center; gap: 8px; }
+/* One fixed track and no stretched rows: a long name ("WooCommerce") or a two-line one
+   ("WhatsApp API") must never widen the card, which is square through aspect-ratio. */
+.tech-tile { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; justify-items: center; gap: 8px; }
 .tech-tile__card {
   display: grid; place-items: center; width: 100%; aspect-ratio: 1; border-radius: 18px;
   background: var(--tile); border: 1.5px solid color-mix(in srgb, var(--line) 15%, transparent);
@@ -342,7 +344,8 @@
 .tech-item { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; }
 .tech-item img { width: 16px; height: 16px; filter: grayscale(1); opacity: .7; transition: filter .2s ease, opacity .2s ease; }
 .tech-item:hover img { filter: none; opacity: 1; }
-/* Dark theme: icons stay light grey, even on hover (several logos are black). */
+/* Dark theme: icons stay grey, even on hover, inverted so black logos turn light grey.
+   No brightness(0): it flattens filled icons (initials badges, Adobe) into blank squares. */
 [data-theme="dark"] .tech-item img,
-[data-theme="dark"] .tech-item:hover img { filter: grayscale(1) brightness(0) invert(.8); opacity: 1; }
+[data-theme="dark"] .tech-item:hover img { filter: grayscale(1) invert(.85); opacity: 1; }
 .tech-learning { padding: 1px 8px; border-radius: 99px; background: var(--ginger); color: var(--on-ginger); font-size: 11px; font-weight: 800; }
