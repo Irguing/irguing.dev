@@ -59,3 +59,13 @@ mark { color: inherit; background: linear-gradient(var(--mark), var(--mark)) 0 8
 .cv-button svg { transition: transform .25s ease; }
 .cv-button:hover svg, .cv-button:focus-visible svg { transform: translateY(2px); }
 .cv-button--big { padding: 14px 26px; font-size: 18px; }
+
+.github-button {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 18px; border-radius: 99px;
+  background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none;
+  transition: box-shadow .25s ease, transform .15s ease;
+}
+.github-button:hover, .github-button:focus-visible { box-shadow: 0 0 0 4px color-mix(in srgb, var(--ink) 25%, transparent); }
+.github-button:active { transform: scale(.97); }
+.github-button__arrow { transition: transform .25s ease; }
+.github-button:hover .github-button__arrow, .github-button:focus-visible .github-button__arrow { transform: translate(2px, -2px); }

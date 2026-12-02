@@ -49,6 +49,17 @@ test('the hero CV button downloads the PDF in the page language', async ({ page 
   }
 })
 
+test('the hero GitHub button sits next to the CV button and opens the profile', async ({ page }) => {
+  for (const [lang, label] of [['es', 'Ver mi GitHub'], ['en', 'See my GitHub']]) {
+    await page.goto(`/${lang}`)
+    const button = page.locator('main .hero-ctas .github-button')
+    await expect(button).toHaveText(label)
+    await expect(button).toHaveAttribute('href', 'https://github.com/Irguing')
+    await expect(button).toHaveAttribute('target', '_blank')
+    await expect(page.locator('main .hero-ctas .cv-button')).toBeVisible()
+  }
+})
+
 test('every approved home note is rendered', async ({ page }) => {
   await page.goto('/es')
   const homeIds = Object.keys(notes.es).filter((id) => !id.startsWith('case.') && !id.startsWith('ai.'))

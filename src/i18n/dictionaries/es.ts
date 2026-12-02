@@ -26,6 +26,7 @@ export const es = {
     stackLabel: 'Stack',
     remote: 'Madrid o remoto',
     ctaCv: 'Descargar CV',
+    ctaGithub: 'Ver mi GitHub',
     photoAlt: 'Retrato en blanco y negro de Irguing Frautes',
   },
   home: {

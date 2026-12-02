@@ -3,6 +3,7 @@ import type { Locale } from '@/i18n/config'
 import type { Dictionary } from '@/i18n/dictionaries/es'
 import { getNote } from '@/content/notes'
 import { CvButton } from './CvButton'
+import { GitHubButton } from './GitHubButton'
 import { MarginNote, noteFor } from './MarginNote'
 import { Section } from './Section'
 
@@ -24,7 +25,10 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           <ul className="chips" aria-label={dict.hero.stackLabel}>
             {[...STACK, dict.hero.remote].map((item) => <li key={item}>{item}</li>)}
           </ul>
-          <CvButton lang={lang} label={dict.hero.ctaCv} />
+          <div className="hero-ctas">
+            <CvButton lang={lang} label={dict.hero.ctaCv} />
+            <GitHubButton label={dict.hero.ctaGithub} />
+          </div>
         </div>
         <figure className="hero-photo">
           <Image src="/images/me/irguing.jpg" alt={dict.hero.photoAlt} width={960} height={1200} preload sizes="(min-width: 860px) 340px, 80vw" />
