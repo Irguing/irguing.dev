@@ -26,7 +26,7 @@ export const es = {
     stackLabel: 'Stack',
     remote: 'Madrid o remoto',
     ctaCv: 'Descargar CV',
-    photoAlt: 'Irguing Frautes sonriendo en casa',
+    photoAlt: 'Retrato en blanco y negro de Irguing Frautes',
   },
   home: {
     workTitle: 'Casos',

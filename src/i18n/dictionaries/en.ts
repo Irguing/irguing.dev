@@ -28,7 +28,7 @@ export const en: Dictionary = {
     stackLabel: 'Stack',
     remote: 'Madrid or remote',
     ctaCv: 'Download CV',
-    photoAlt: 'Irguing Frautes smiling at home',
+    photoAlt: 'Black and white portrait of Irguing Frautes',
   },
   home: {
     workTitle: 'Work',
